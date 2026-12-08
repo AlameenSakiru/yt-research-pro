@@ -1,6 +1,6 @@
 # Then You Woke Up — channel plan
 
-Animated stories where the viewer is the main character. Each video asks one "What if you…" question and follows what happens to you, day by day.
+Animated stories where the viewer is the main character. Each video takes one strange change to your life and follows what happens to you, day by day.
 
 - **Channel name:** Then You Woke Up (handle `@ThenYouWokeUp` was free on 8 December 2026). Second choice: What If Tuesday (`@WhatIfTuesday`, also free).
 - **Goal:** 1,000 subscribers and 4,000 public watch hours.
@@ -13,7 +13,7 @@ YouTube refuses channels for mass-produced, repetitive or borrowed content. Thes
 | Rule | Why |
 |---|---|
 | Every episode is a new, hand-written story with its own characters, places and ending | The repetition rule is about videos that are the same inside, so each one must be different inside |
-| Titles keep the searched phrase ("What If You…") but each names a specific, different idea | The phrase is what people search and click; the idea is what makes each video its own |
+| The title format changes every video: five formats in rotation, never the same one twice in a row, "What If" at most one video in four | A channel where every title starts the same way looks mass-produced; the search phrase goes in the description instead |
 | One steady narrator voice, natural pace, plus your own voice at the start and end of every video | A real person's voice in each video is the clearest sign the channel is not automated |
 | Our own drawn characters and scenes only | No Pokémon, anime, superheroes, game characters or other people's footage |
 | Clean stories with adult characters | No sexual content and no "crush" or school romance plots, which are the riskiest part of this niche |
@@ -30,7 +30,7 @@ Taken from the 1,928 videos on new channels in the scan (172 of them passed 100,
 2. **A catch or a place that makes it a story:** "…in prison", "…but everyone else had 2 seconds of lag", "…every time you lied".
 3. **Short and plain:** almost all are under 60 characters, with no names and no jargon.
 
-Each of our titles is written to that pattern. See `topics.md`.
+Each of our titles has those three things, but the wording rotates through five formats so no two uploads in a row look alike. See `topics.md`.
 
 ## Who does what
 

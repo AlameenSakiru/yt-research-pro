@@ -1,33 +1,51 @@
 # Title list
 
-Each title follows the pattern of the clean winners in the scan: a power anyone understands, plus a catch that makes it a story. "Closest proven title" is a real video from a new channel and its views, to show the idea has an audience. Our stories are our own.
+The title format changes from video to video. No two uploads in a row use the same format, and "What If" is used for at most one video in four.
 
-| # | Title | The catch that drives the story | Closest proven title (views) |
+## The five formats
+
+All five already get views on new channels in this niche. The example is a real video from the scan with its views.
+
+| Format | How it reads | Real example (views) |
+|---|---|---|
+| A. Statement and twist | Two short sentences; the second one is the catch | I Can Breathe Underwater. The Coast Guard Keeps Saving Me. (1,200,000) |
+| B. Imagine | "Imagine…" plus one clear picture | Imagine Seeing Everyone's Bank Balance (134,000) |
+| C. You, right now | A plain statement about you, in the present | You Get $1,000 Every Time Someone Rejects You (99,000) |
+| D. Everyone or nobody | The whole world changes, or everyone except you | Everyone Can Suddenly Hear Your Thoughts (81,000) |
+| E. What if | The classic question | What If You Had Two Hearts? (495,000) |
+
+**What the numbers say about varying the format:** on these channels, 30% of "What If" videos passed 10,000 views against 26% for other formats, so the everyday result is about the same. The very big hits are rarer without "What If": 10% passed 100,000 views against 4% (157 videos in the other-formats group, so this is a rough figure). That is the price of the safer approach.
+
+**Search:** the first line of every description still asks the question in plain "what if you…" words, so the video can be found by that search whatever the title says.
+
+## The list
+
+| # | Format | Title | The catch that drives the story |
 |---|---|---|---|
-| 1 | What If You Could See Every Lie People Told? | You can see your own number too | What If You Grew 1 Inch Every Time You Lied? (542,000) |
-| 2 | What If You Could Only Tell the Truth for 30 Days? | You have a job interview, a wedding speech and a landlord | What If Nobody Could Lie… Except You? (729,000) |
-| 3 | What If You Had Infinite Luck for One Week? | The luck has to come from someone else | What If You Had Infinite Luck in Prison? (799,000) |
-| 4 | What If You Could Talk to Any Animal? | Animals have complaints, and they know things | What If You Could Talk To Any Animal? (408,000) |
-| 5 | What If You Woke Up 1,000 Years in the Future? | Nobody there has heard of money | What If You Woke Up 20,000 Years in the Future? (467,000) |
-| 6 | What If You Never Needed to Sleep Again? | You get 8 extra hours a day and nobody to spend them with | What If You Slept 100 Years but Could Hear Everything? (323,000) |
-| 7 | What If Everyone Forgot You Existed at Midnight? | Every day you have to earn your life back by sunset | What If You Were The ONLY ONE With SHAME? (359,000) |
-| 8 | What If You Could Pause Time, but Only for 10 Seconds? | Ten seconds is enough to fix small things and ruin big ones | What If Everyone Else Had 2 Seconds of LAG? (437,000) |
-| 9 | What If You Could Breathe Underwater but Not in Air? | Your whole life has to move into the sea | What If You Could Only Breathe Underwater? (645,000) |
-| 10 | What If You Had a Pet Storm Cloud? | It follows you indoors and it has moods | What If You Had a PET Tornado? (715,000) |
-| 11 | What If Real Life Had a Save Button? | You only get one save slot | What If Real Life Became an RPG? (315,000) |
-| 12 | What If You Were the Smartest Person on a Desert Island? | Being smart does not open a coconut | What If You Had Infinite IQ on a Deserted ISLAND? (2,000,000) |
-| 13 | What If You Were Frozen for 100 Years and Woke Up Today? | You are from 1926 and the phone is terrifying | What If You Were Frozen for 1,000 Years? (515,000) |
-| 14 | What If Everyone Could Hear Your Thoughts? | It starts in a quiet elevator | What If Everyone Was a Genius but You? (402,000) |
-| 15 | What If You Found Out Your Parents Were Secretly Billionaires? | They hid it for a reason | What If Your Parents Pretended to Be Poor but Were Secretly Billionaires? (401,000) |
-| 16 | What If You Could Rewind One Minute, Once a Day? | You always spend it too early | What If You Got Stuck in the Past When Your Mom Was a Kid? (416,000) |
-| 17 | What If You Had Two Hearts? | One of them is braver than the other | What If You Had Two Hearts? (495,000) |
-| 18 | What If Gravity Stopped Working Only for You? | Shopping, sleeping and wind become problems | What If You Became 4D in a 3D World? (572,000) |
-| 19 | What If You Could Understand Every Language Overnight? | You hear what the tourists, the neighbors and the parrots really say | What If You Were a Baby But Could Understand Everything? (552,000) |
-| 20 | What If You Were the Strongest Person in the World? | Everything you own breaks | What If You Were the Strongest Person in the World? (697,000) |
+| 1 | A | You Can See Every Lie People Tell. Even Your Own. | Your own number is the worst one |
+| 2 | E | What If You Were the Smartest Person on a Desert Island? | Being smart does not open a coconut |
+| 3 | A | You Can Breathe Underwater. You Can't Breathe Air. | Your whole life has to move into the sea |
+| 4 | B | Imagine Having Perfect Luck for One Week | The luck has to come from someone else |
+| 5 | D | Every Animal Can Suddenly Talk to You | Animals have complaints, and they know things |
+| 6 | C | You Wake Up 1,000 Years Late | Nobody there has heard of money |
+| 7 | D | Everyone Forgets You Exist at Midnight | Every day you earn your life back by sunset |
+| 8 | E | What If You Never Needed to Sleep Again? | Eight extra hours a day and nobody to spend them with |
+| 9 | A | You Can Pause Time. Only for 10 Seconds. | Enough to fix small things and ruin big ones |
+| 10 | B | Imagine a Storm Cloud That Follows You Everywhere | It comes indoors and it has moods |
+| 11 | C | Your Life Now Has a Save Button | You only get one save slot |
+| 12 | D | Everyone Can Hear Your Thoughts | It starts in a quiet elevator |
+| 13 | E | What If You Were Frozen in 1926 and Woke Up Today? | The phone is terrifying |
+| 14 | A | Your Parents Are Billionaires. They Never Told You. | They hid it for a reason |
+| 15 | C | You Can Only Tell the Truth for 30 Days | A job interview, a wedding speech and a landlord |
+| 16 | B | Imagine Rewinding One Minute, Once a Day | You always spend it too early |
+| 17 | E | What If You Had Two Hearts? | One of them is braver than the other |
+| 18 | D | Gravity Stops Working, but Only for You | Shopping, sleeping and wind become problems |
+| 19 | C | You Understand Every Language Overnight | You hear what the tourists, the neighbors and the parrots really say |
+| 20 | A | You Are the Strongest Person Alive. Everything You Own Is Broken. | Strength is mostly a nuisance |
 
 ## Order
 
-Videos 1 to 5 are numbers 1, 12, 9, 3 and 4. Number 1 is first because its opening is already animated. After five videos we check the numbers and let the best performer decide what comes next.
+Upload in the order listed. After five videos we check which format did best and use it a little more often, without dropping the rotation.
 
 ## Left out on purpose
 

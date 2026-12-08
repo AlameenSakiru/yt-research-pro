@@ -1,7 +1,7 @@
-# Episode 1 — What If You Could See Every Lie People Told?
+# Episode 1 — You Can See Every Lie People Tell. Even Your Own.
 
-- **Title:** What If You Could See Every Lie People Told?
-- **Spare titles to try if the first is weak after 48 hours:** "What If You Could See How Many Lies Everyone Told Today?" / "What If Everyone's Lies Showed Up as a Number Over Their Head?"
+- **Title:** You Can See Every Lie People Tell. Even Your Own.
+- **Spare titles to try if the first is weak after 48 hours:** "Everyone's Lies Now Show as a Number Over Their Head" / "Imagine Seeing How Many Lies Everyone Told Today"
 - **Length:** 1,812 spoken words, about 13 minutes at a storytelling pace.
 - **Voices:** lines marked YOU are recorded by you. Everything else is the narrator.
 - **Scene notes** in square brackets are for the animation and are not spoken.
@@ -359,10 +359,10 @@ Worth it.
 
 **Description:**
 
-You wake up on a normal Tuesday and everyone has a number over their head: the lies they have told today. Your roommate, your boss, your mom. And you.
+What if you could see every lie people told? You wake up on a normal Tuesday and everyone has a number over their head: the lies they have told today. Your roommate, your boss, your mom. And you.
 
 An original animated story. Written, drawn and narrated for this channel.
 
-New "What if you…" story every two days. Subscribe so you do not miss the next one.
+A new story every two days. Subscribe so you do not miss the next one.
 
 **Thumbnail:** you (yellow shirt) looking shocked at the boss, a huge "214" bubble over his head and a small "0" over Maya behind him. Three words at most: "HE'S ON 214".
