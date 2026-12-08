@@ -97,3 +97,33 @@ Subscribers per 1,000 views run from about 2 to 6.
 - How long viewers watch.
 - How the winning channels make their animation.
 - Larger samples for the small niches that looked promising.
+
+## Addendum, 8 December 2026: niches where titles and topics vary
+
+The "What If You…" pick was questioned because every video shares one title pattern. Among its successful channels, 93% of a channel's titles open with the same two words. I re-ranked the scan by that measure and widened the sample for the four best niches whose titles vary (about 40 newest-first searches each).
+
+Share of channels 14 to 90 days old with 1,000 subscribers or more:
+
+| Niche | Before widening | After widening | Under 30 days old | 90 days to a year |
+|---|---|---|---|---|
+| What If You… stories (for comparison) | 42 of 105 (40%) | unchanged | 16 of 64 (25%) | 8 of 22 (36%) |
+| True crime | 3 of 6 | 5 of 16 (31%) | 1 of 12 | 6 of 10 |
+| Old films and stars | 5 of 17 | 12 of 46 (26%) | 0 of 15 | 10 of 21 (48%) |
+| Ship stories and how ships work | 5 of 9 | 4 of 26 (15%) | 0 of 9 | 4 of 10 |
+| History stories | 7 of 20 | 10 of 105 (10%) | 0 of 54 | 6 of 42 (14%) |
+
+What the winners in each make:
+
+- **True crime:** police interrogation footage and court cases, with one headline pattern ("…Has No Idea Police Already…"). Sensitive subject, borrowed footage, and titles as repetitive as the what-if ones.
+- **Old films and stars:** numbered gossip lists about real people ("12 Stars Who…"). Also a repeated title pattern, with claims about real people that are hard to check.
+- **Ship stories:** each video answers a different question about a real ship (ShaftAlley: 34 days old, 2,980 subscribers, 948,000 views, 30-minute videos built from archive photos). Clean and varied, but only 4 of 26 new channels have reached 1,000 subscribers.
+- **History stories:** crowded; 0 of 54 channels under 30 days old have 1,000 subscribers.
+
+Findings:
+
+- The small samples were misleading, as warned: ship stories fell from 5 of 9 to 4 of 26.
+- No varied-title niche comes close to the what-if rate inside the first 30 days. Across history, old films and ships, 0 of 78 channels under 30 days old had 1,000 subscribers.
+- The two varied niches with the best rates (true crime, old films) turn out to use repeated title patterns too.
+- Whether what-if channels get approved for monetization is still unknown. Public channel pages show no reliable sign of it.
+
+Tool: `python3 tools/base_rate.py --list "ship stories"` (also "history stories wide", "old films and stars wide", "true crime wide").
