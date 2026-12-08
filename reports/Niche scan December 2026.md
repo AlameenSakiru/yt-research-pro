@@ -1,5 +1,7 @@
 # Niche scan, December 6, 2026
 
+> Correction, December 8: a fairer second check found that the pick below does not hold up and that this report's view of the niche was too optimistic, because it only looked at most-viewed videos. See `Verification of the niche pick December 2026.md`.
+
 This round measured YouTube directly instead of reading articles about it. The question was the one that sank the last niche: where are brand-new, small channels getting views right now?
 
 ## How it was measured

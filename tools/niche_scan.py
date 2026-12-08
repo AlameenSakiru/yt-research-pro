@@ -137,12 +137,14 @@ def channel_facts(url):
             break
         time.sleep(2)
     subs = re.search(r'"([\d.,]+[KMB]?) subscribers?"', html)
-    views = re.search(r'"([\d,]+) views"', html)
+    views = re.search(r'"viewCountText":"([\d,]+) views"', html) or re.search(r'"([\d,]+) views"', html)
+    videos = re.search(r'"videoCountText":"([\d,]+) videos?"', html)
     joined = re.search(r'"Joined ([A-Za-z]+ \d+, \d{4})"', html)
     country = re.search(r'"country":"([^"]+)"', html)
     return {
         "subs": to_number(subs.group(1)) if subs else None,
         "total_views": to_number(views.group(1)) if views else None,
+        "videos": to_number(videos.group(1)) if videos else None,
         "joined": joined.group(1) if joined else None,
         "country": country.group(1) if country else None,
     }
