@@ -2,9 +2,10 @@
 
 - **Title:** What If You Could See Every Lie People Told?
 - **Spare titles to try if the first is weak after 48 hours:** "What If You Could See How Many Lies Everyone Told Today?" / "What If Everyone's Lies Showed Up as a Number Over Their Head?"
+- **Length:** 1,812 spoken words, about 13 minutes at a storytelling pace.
 - **Voices:** lines marked YOU are recorded by you. Everything else is the narrator.
 - **Scene notes** in square brackets are for the animation and are not spoken.
-- **Characters (all adults):** You, Sam (roommate), the boss, Maya (accounts), Mom, Dev (friend), a landlord, a car salesman.
+- **Characters (all adults):** You, Sam (roommate), the boss, Maya (accounts), Mom, Dev, Priya and Tom (friends), Dev's sister, a landlord, a car salesman.
 
 ---
 
@@ -187,6 +188,40 @@ Your mom ended that call on six. You had assumed six lies meant six things she w
 She was not hiding from you. She was looking after you.
 
 A lie is not one size. And the number cannot tell the difference. A nine could be nine betrayals. Or it could be nine times someone said, "No, you take the last one. I'm full."
+
+## Day 6
+
+[A birthday dinner. A long table, six friends, a cake.]
+
+You would think that would be the lesson. It is not. Not yet.
+
+On day six, it is Dev's birthday dinner, and you cannot stop yourself.
+
+Priya says she loves the scarf Dev's sister gave her. Tick. You raise an eyebrow.
+
+Tom says he is "basically" training for a marathon. Tick. You cough.
+
+Dev's sister says traffic was terrible, that's why she was late. Tick. And before you can stop your own mouth, you say, "Was it, though?"
+
+The table goes quiet. Somebody pushes peas around a plate.
+
+Nobody has done anything wrong. A scarf, a marathon, some traffic. Small, soft lies, the kind that keep a dinner pleasant. And you have spent two hours poking a hole in every one of them.
+
+On the way out, Dev stops you at the door.
+
+"What is going on with you this week? It's like you're keeping score."
+
+You open your mouth to say, "Nothing." You can feel the tick coming before you even say it.
+
+So you say, "I don't know how to explain it."
+
+He nods, slowly. He does not invite you to the next poker night.
+
+[Your bathroom, late. The mirror: "23".]
+
+At home, the mirror says twenty-three. Lower than Tuesday. You have told fewer lies all week.
+
+You have also never been worse company.
 
 ## Day 8
 
