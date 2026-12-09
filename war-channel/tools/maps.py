@@ -66,6 +66,16 @@ def hiroshima(out):
     x, y = m(132.95, 34.08); ax.text(x, y, 'Inland Sea', fontsize=26, fontname=FONT, color='#44525c', style='italic', ha='center')
     fig.savefig(os.path.join(out, 'map-hiroshima-kure-fukuyama.png')); plt.close(fig)
 
+def saipan(out):
+    lat0, lat1 = 9.0, 40.5; w = frame_width(lat0, lat1, 138); lon0 = 138.5 - w / 2
+    fig, ax, m = base(lon0, lon0 + w, lat0, lat1, 'i')
+    place(ax, m, 139.6917, 35.6895, 'Tokyo', big=True, dx=26, dy=18)
+    place(ax, m, 145.75, 15.19, 'Saipan', big=True, dx=18, dy=-12)
+    xs, ys = m([145.75, 139.6917], [15.19, 35.6895]); ax.plot(xs, ys, color=RED, linewidth=4, dashes=(4, 2.5), zorder=4)
+    x, y = m(153.0, 27.0); ax.text(x, y, 'Pacific Ocean', fontsize=28, fontname=FONT, color='#44525c', style='italic', ha='center')
+    x, y = m(127.5, 21.0); ax.text(x, y, 'Philippine Sea', fontsize=24, fontname=FONT, color='#44525c', style='italic', ha='center')
+    fig.savefig(os.path.join(out, 'map-saipan-to-tokyo.png')); plt.close(fig)
+
 if __name__ == '__main__':
     out = sys.argv[1]; os.makedirs(out, exist_ok=True)
-    road(out); japan(out); hiroshima(out); print(sorted(os.listdir(out)))
+    road(out); japan(out); hiroshima(out); saipan(out); print(sorted(os.listdir(out)))

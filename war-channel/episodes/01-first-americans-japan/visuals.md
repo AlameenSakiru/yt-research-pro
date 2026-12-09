@@ -1,34 +1,32 @@
 # Video 1: picture plan and pronunciation guide
 
-For `narration.txt`, fourth draft. Times assume 140 words a minute.
-Nothing here has been collected or rights-checked yet. "Listed" means I saw it named on an archive page today. "To be found" means I expect it exists but have not seen it listed.
+For `narration.txt`, fourth draft, and the recorded voice in `voice/01.mp3` to `12.mp3`. Times are from the recording (18 min 54 s).
+
+Every photograph named here is in `pictures/`, sorted into a folder per section, with a ready-made 1920 by 1080 version of each in `pictures/framed/`. `pictures/credits.md` gives the archive's caption, the source page and the rights for every file. Maps are in `pictures/maps/`.
 
 ## Picture plan
 
-| Time | Section | On screen | Status |
-| --- | --- | --- | --- |
-| 0:00–1:55 | Opening: the road | Map of Atsugi to Yokohama with the convoy moving along it; newsreel of MacArthur stepping off the plane; stills of bombed Yokohama. Text card: "30 August 1945" | Newsreel "Allied Forces Land In Japan (1945)", US National Archives. No film of the soldiers with their backs turned has been found: use the map and a drawn line of figures |
-| 1:55–3:55 | The broadcast | Text card: "15 August 1945, Tokyo". Photographs of crowds listening to the broadcast; a street loudspeaker; diary lines set as text while they are read | Press photographs of crowds listening to the broadcast: to be found. No picture of Yoshizawa was found: do not show a face for her |
-| 3:55–4:25 | What they had been told | Wartime posters and cartoons | Wartime posters and cartoons: to be found |
-| 4:25–7:35 | Thirteen days | Calendar counting 15 to 28 August; map of Kanagawa and Atsugi; women's home-defence drill photographs; diary lines as text | Drill photographs: to be found. Kanda Station notice: no picture, use text on a wall texture |
-| 7:35–8:15 | First landing | Transport planes at Atsugi, 28 August | Newsreel listed (same reel as the opening) |
-| 8:15–9:50 | The road, answered | Return to the opening map. Split screen for the two reporters' answers, each as a typed line | Reporters' words as text; Yokohama ruins stills |
-| 9:50–10:05 | Subscribe ask | Channel banner strip | Made |
-| 10:05–11:30 | The doctor in Hiroshima | Text card: "15 September 1945, Hiroshima". Stills of the ruined city, the hospital, the station; diary lines as text | The Hiroshima newspaper article describes US Strategic Bombing Survey photographs of the city from October and November 1945: to be found |
-| 11:30–13:05 | Two boys | US Navy photograph of children receiving sweets on Aioi Bridge, November 1945; Truman Library photograph of boys around a jeep; a wheat field (modern footage, clearly not presented as 1945) | The Aioi Bridge photograph is described in the Hiroshima newspaper article; the jeep photograph was listed in an earlier search. Rights to be checked |
-| 13:05–14:35 | Resentment, crimes, censorship | Ginza street scenes; a censored proof if one can be found; plain text cards for the dates. No re-creations | "Shopping on the Ginza" and "Strolling on the Ginza" are listed in the University of Maryland collection. A censored proof: to be found |
-| 14:35–17:00 | Hunger | Black-market stalls at Shimbashi and Shinjuku; "Bartering for Food, 1947"; "Food Rationing, 1945"; ration lines; school-lunch photographs | The first four are listed in the University of Maryland collection; school-lunch photographs: to be found. Rights to be checked |
-| 17:00–18:05 | The photograph | The Emperor and MacArthur, 27 September 1945, held on screen while the description is read | US Army photograph by Gaetano Faillace |
-| 18:05–18:35 | Letters and the joke | A stack of letters; the pun set as text: "demo-kurushi" | To be found |
-| 18:35–19:30 | Today | Modern Atsugi; text card with the 2024 newspaper date; the two men's ages as text | To be found |
-| 19:30–20:55 | Closing and final ask | Return to the map of the road, then the Aioi Bridge photograph | As above |
+| Time | Voice file | Section | On screen | What is still missing |
+| --- | --- | --- | --- | --- |
+| 0:00–1:42 | 01 | The road to Yokohama | `maps/map-road-to-yokohama.png` (draw the line along it); `01-road/`: MacArthur stepping down at Atsugi, MacArthur with his generals, the fleet under Mount Fuji, the guarded New Grand Hotel where the road ended. Text card: "30 August 1945" | No photograph of the soldiers with their backs turned exists in these archives. Use the map and the line of the reporters' words |
+| 1:42–3:33 | 02 | The voice at noon | Text card: "15 August 1945, Tokyo". `02-broadcast/`: three Navy photographs of Japanese prisoners on Guam hearing the same broadcast (say "prisoners on Guam" on screen). Diary lines set as text while they are read | A photograph of a Tokyo crowd at the broadcast. No picture of Yoshizawa was found: do not show a face for her |
+| 3:33–5:06 | 03 | What they had been told | `maps/map-saipan-to-tokyo.png`; the fleet pictures from `01-road/` and `05-landing/` as the enemy drawing near; the slogan set as a text card | Wartime posters and cartoons, Saipan civilians: none in these archives |
+| 5:06–6:49 | 04 | Dying is cheap | `04-waiting/`: Tokyo in ruins from the air and from the street; the Japanese delegation flying to Manila and meeting the Americans (for "actually gentlemanly"); Japanese officers coming aboard American ships with charts. Kanda Station notice as text on a wall texture | A picture of the Atsugi mutiny or of the home-defence drills |
+| 6:49–9:00 | 05 | Backs to the road | `05-landing/`: first pilots at Atsugi, marines landing in battle gear, weapons destroyed, the handover of Yokosuka in colour, a Japanese working party rigging the gangway, **the Japanese man watching troops land** (`the-war-against-japan-p-459.jpg`), the sailor on the bicycle. Reporters' answers as two typed lines over the road map. Subscribe strip at the end | Nothing essential |
+| 9:00–10:18 | 06 | The doctor in Hiroshima | `maps/map-japan-tokyo-hiroshima.png`; troops landing at Yokohama for the 430,000 line; `06-hiroshima/`: the city from the air, the man sitting in the ruins, the ruined church, the view with Hiroshima Station behind. Diary lines as text | A picture of the Communications Hospital itself |
+| 10:18–11:40 | 07 | Two boys | `maps/map-hiroshima-kure-fukuyama.png`; `07-boys/`: boys round an American jeep, small children in a Tokyo street, children among damaged buildings. A wheat field (modern footage, clearly not presented as 1945) | A picture of sweets being handed out; no picture of either boy |
+| 11:40–13:05 | 08 | What could not be printed | `08-printed/`: the Ginza crossing, the English warning sign on the Ginza, women in kimono, a crowded pavement, the subway entrance with its English sign. Plain text cards for the crimes and the censorship. No re-creations | A censored page proof |
+| 13:05–15:16 | 09 | Hunger | `09-hunger/`: the Yokohama shantytown, the street vendor, stalls and markets, **the "Silk good. For sale. Military person only" window sign**, the souvenir shop sign, the rickshaw in the ruins, the countryside from the air | Ration queues, the returning soldiers and settlers, school lunches |
+| 15:16–16:44 | 10 | The photograph | `10-photo/truman-library-98-2431.jpg`, the Emperor and MacArthur, held on screen while it is described; tanks parading past the Imperial Palace. The pun set as text: "demo-kurushi" | A picture of the letters |
+| 16:44–17:39 | 11 | What is left | `11-today/`: the American air station at Atsugi in 1963, children near Atsugi in 1963, Hiroshima rebuilding in 1949, Yokohama from the air in 1950. Text card with the 2024 newspaper date and the two men's ages | A present-day picture of Atsugi |
+| 17:39–18:54 | 12 | The other side of the road | Back to the road map, then the Japanese man watching the landing, then the boys round the jeep. Final ask | Nothing |
 
-Sections that have no film of their own and depend on maps, stills and text: the broadcast, the thirteen days, the doctor's diary, the bread. That is about seven of the twenty-one minutes, so the diary text design has to carry them.
+Sections that depend mostly on maps, text and diary lines: the broadcast, what they had been told, and the letters. That is about four of the nineteen minutes, so the diary text design has to carry them.
 
-## Two things to settle before recording
+## Two things for the edit
 
 - **Quoted lines.** The script introduces each quotation with "these are her words" or "he wrote". Showing the words on screen at the same moment makes it clear where the quotation starts and stops.
-- **Pace.** At 140 words a minute the film runs about 21 minutes. A faster voice at 150 brings it to about 19 and a half.
+- **Pace.** The recording runs 18 minutes 54 seconds with almost no pauses. Add about a second of silence between sections and the film comes to roughly 19 and a half minutes.
 
 ## Pronunciation guide
 
