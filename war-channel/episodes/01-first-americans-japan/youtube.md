@@ -6,7 +6,7 @@ What the Japanese Really Thought When the First Americans Landed
 
 ## Thumbnail
 
-`thumbnail.jpg` in this folder.
+Two candidates in this folder: `thumbnail-illustrated.jpg` (an illustrated face, supplied for the channel) and `thumbnail.jpg` (a real archive photograph). Upload both with YouTube's "Test & compare" if the channel has it; otherwise start with the illustrated one.
 
 ## Description
 
