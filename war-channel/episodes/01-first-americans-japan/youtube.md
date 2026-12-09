@@ -44,7 +44,7 @@ Official US Navy and US Army photographs, US National Archives (via the Naval Hi
 Harry S. Truman Library & Museum
 Maps drawn for this channel
 
-The narration is a synthetic voice. Every quotation shown on screen in quotation marks is from the sources above.
+Every quotation shown on screen is from the sources above.
 
 If your father or grandfather was one of those young Americans in Japan in 1945, or if your family was behind those shutters, tell us the story in the comments. We read every one.
 ```

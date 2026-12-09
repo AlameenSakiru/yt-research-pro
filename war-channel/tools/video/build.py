@@ -10,7 +10,7 @@ The episode folder holds edit.py (CARDS, CAPTIONS and SHOTS), narration.txt, voi
 (the time at which each word of the script is spoken in the full recording). A shot starts at an anchor: a line
 number of narration.txt, optionally followed by a colon and the first words of a phrase inside that line.
 """
-import importlib.util, json, math, os, re, subprocess, sys
+import importlib.util, json, math, os, re, subprocess, sys, zlib
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
@@ -213,33 +213,77 @@ def schedule(ep, m):
 
 # ---------------------------------------------------------------- drawing frames
 
+def bands(im, blank):
+    """The rows of a card that hold something (a line of text, a rule, a slip of paper), top to bottom, as (first, last) row pairs."""
+    diff = np.abs(np.asarray(im, dtype=np.int16) - np.asarray(blank, dtype=np.int16)).max(axis=2) > 28
+    rows = np.flatnonzero(diff.any(axis=1)); out = []
+    for y in rows:
+        if out and y - out[-1][1] < 26: out[-1][1] = y
+        else: out.append([y, y])
+    return [(max(12, y0 - 12), min(H, y1 + 13)) for y0, y1 in out]
+
+_vig = []
+def vignette():
+    """A soft darkening toward the corners, as a lens gives."""
+    if not _vig:
+        y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+        r = np.hypot((x - W / 2) / (W / 2), (y - H / 2) / (H / 2)) / math.sqrt(2)
+        _vig.append(Image.fromarray((np.clip((r - 0.5) / 0.5, 0, 1) ** 2 * 54).astype(np.uint8)))
+        _vig.append(Image.new('RGB', (W, H), (18, 14, 10)))
+    return _vig
+
 class Shot:
+    """One shot: a still image, a camera move across it, and (for cards) the lines of text arriving one after another."""
     def __init__(self, ep, m, row, end, index):
         self.t0, kind, ref, opts, _ = row; self.t1 = end + MIX; self.kind = kind
-        self.strip = None
+        self.strip = None; self.rows = None; self.cut = bool(opts.get('cut')); mid = (W / 2, H / 2)
         if kind == 'card':
-            self.im = card(m.CARDS[ref], ep); a, b, focus = 1.0, 1.02, (W / 2, H / 2)
+            spec = m.CARDS[ref]; dark = spec['kind'] == 'statement'; self.cut = self.cut or dark
+            self.im = card(spec, ep); a, b, ca, cb = 1.0, 1.02, mid, mid
+            self.blank = np.asarray(texture(INK if dark else PAPER, seed=11 if dark else 7), dtype=np.float32)
+            self.full = np.asarray(self.im, dtype=np.float32); self.rows = bands(self.im, self.blank)
+            self.step = min(0.32, max(0.08, (end - self.t0 - 1.5) * 0.4 / max(1, len(self.rows))))
+            self.shown = self.t0 + 0.2 + (len(self.rows) - 1) * self.step + 0.5
         elif kind == 'map':
             self.im = Image.open(os.path.join(ep, 'pictures', 'maps', ref)).convert('RGB').resize((W, H), Image.LANCZOS)
-            fx, fy = opts.get('focus', (0.5, 0.5)); a, b, focus = 1.0, opts.get('zoom', 1.12), (fx * W, fy * H)
+            fx, fy = opts.get('focus', (0.5, 0.5)); a, b, ca, cb = 1.0, opts.get('zoom', 1.12), mid, (fx * W, fy * H)
         else:
             cap = opts.get('cap', m.CAPTIONS.get(ref)); self.im, box, self.strip = plate(os.path.join(ep, 'pictures', ref), cap)
-            long = self.t1 - self.t0 > 12; z = opts.get('zoom', 1.11 if long else 1.07)
-            fx, fy = opts.get('focus', (0.5, 0.5)); focus = (box[0] + fx * (box[2] - box[0]), box[1] + fy * (box[3] - box[1]))
-            a, b = (z, 1.0) if opts.get('out') or (index % 2 and 'focus' not in opts) else (opts.get('start', 1.0), z)
-        self.a, self.b, self.focus = a, b, focus; self.cache = None
+            long = self.t1 - self.t0 > 12; pw, ph = box[2] - box[0], box[3] - box[1]
+            fx, fy = opts.get('focus', (0.5, 0.5)); focus = (box[0] + fx * pw, box[1] + fy * ph)
+            pick = (zlib.crc32(ref.encode()) + index) % 5
+            if any(k in opts for k in ('focus', 'zoom', 'out', 'start')) or pick in (0, 1, 3):
+                z = opts.get('zoom', (1.11 if long else 1.07) + (pick - 2) * 0.008)
+                if opts.get('out') or (pick == 1 and 'focus' not in opts): a, b = z, 1.0
+                else: a, b = opts.get('start', 1.0), z
+                at = lambda s: tuple(mid[i] + (focus[i] - mid[i]) * (s - 1.0) / max(1e-6, z - 1.0) for i in (0, 1))
+                ca, cb = at(a), at(b)
+            else:                                   # a slow pan along the photograph's longer side
+                a = b = 1.09; vw, vh = W / a, H / a; sign = 1 if pick == 2 else -1
+                if pw >= ph: d = min((W - vw) / 2, max(0.0, (vw - pw) / 2) + 36); ca, cb = (focus[0] - sign * d, focus[1]), (focus[0] + sign * d, focus[1])
+                else: d = min((H - vh) / 2, max(0.0, (vh - ph) / 2) + 30); ca, cb = (focus[0], focus[1] + sign * d), (focus[0], focus[1] - sign * d)
+        self.a, self.b, self.ca, self.cb = a, b, ca, cb
+    def still(self, t):
+        """The card as it stands at time t: each line fades up and settles into place a moment after the one above it."""
+        if self.rows is None or t >= self.shown: return self.im
+        arr = self.blank.copy()
+        for i, (y0, y1) in enumerate(self.rows):
+            e = min(1.0, max(0.0, (t - self.t0 - 0.2 - i * self.step) / 0.5))
+            if e <= 0: continue
+            e = e * e * (3 - 2 * e); d = round((1 - e) * 10)
+            arr[y0:y1] = self.blank[y0:y1] * (1 - e) + self.full[y0 - d:y1 - d] * e
+        return Image.fromarray(arr.astype(np.uint8))
     def frame(self, t):
         u = min(1.0, max(0.0, (t - self.t0) / (self.t1 - self.t0))); u = u * u * (3 - 2 * u) * 0.5 + u * 0.5
         s = self.a + (self.b - self.a) * u; w, h = W / s, H / s
-        k = (s - 1.0) / max(1e-6, max(self.a, self.b) - 1.0) if max(self.a, self.b) > 1 else 0   # drift toward the focus as the zoom deepens
-        cx = W / 2 + (self.focus[0] - W / 2) * k; cy = H / 2 + (self.focus[1] - H / 2) * k
+        cx = self.ca[0] + (self.cb[0] - self.ca[0]) * u; cy = self.ca[1] + (self.cb[1] - self.ca[1]) * u
         x0 = min(max(0.0, cx - w / 2), W - w); y0 = min(max(0.0, cy - h / 2), H - h)
-        out = self.im.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h))
+        out = self.still(t).resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h))
         if self.strip is not None: out.paste(self.strip, (0, H - self.strip.height), self.strip)
         return out
 
 def render(ep, m, sched, k, out):
-    total, rows = sched[k]; n = round(total * FPS); paper = Image.new('RGB', (W, H), PAPER)
+    total, rows = sched[k]; n = round(total * FPS); paper = Image.new('RGB', (W, H), PAPER); mask, dark = vignette()
     shots = [Shot(ep, m, r, rows[i + 1][0] if i + 1 < len(rows) else total, i) for i, r in enumerate(rows)]
     video = os.path.join(out, f'section-{k + 1:02d}.mp4')
     ff = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
@@ -249,7 +293,8 @@ def render(ep, m, sched, k, out):
         t = f / FPS
         while i + 1 < len(shots) and t >= shots[i + 1].t0: i += 1
         fr = shots[i].frame(t)
-        if i > 0 and t - shots[i].t0 < MIX: fr = Image.blend(shots[i - 1].frame(t), fr, (t - shots[i].t0) / MIX)
+        if i > 0 and not shots[i].cut and t - shots[i].t0 < MIX: fr = Image.blend(shots[i - 1].frame(t), fr, (t - shots[i].t0) / MIX)   # dissolve, unless the shot cuts in
+        fr.paste(dark, (0, 0), mask)
         if t < DIP: fr = Image.blend(paper, fr, t / DIP)
         elif total - t < DIP + 0.1: fr = Image.blend(paper, fr, max(0.0, (total - t - 0.1) / DIP))
         ff.stdin.write(fr.tobytes())
@@ -259,13 +304,17 @@ def render(ep, m, sched, k, out):
                     f'adelay={int(LEAD * 1000)}:all=1,apad=whole_dur={n / FPS:.5f},volume=-1.5dB', '-t', f'{n / FPS:.5f}', '-ar', '48000', '-ac', '2', wav], check=True)
     print(f'section {k + 1:02d}: {n / FPS:.1f}s, {len(shots)} shots', flush=True)
 
+# Quiet room tone laid under the whole voice track, so the gaps between sentences are a room's hush and not dead digital silence.
+TONE = 'anoisesrc=color=brown:sample_rate=48000:amplitude=0.5:seed=5,highpass=f=70,lowpass=f=4200,volume=-28dB,aformat=channel_layouts=stereo'
+
 def join(ep, m, out):
     n = len(m.SHOTS)
     with open(os.path.join(out, 'video.txt'), 'w') as f: f.writelines(f"file 'section-{k:02d}.mp4'\n" for k in range(1, n + 1))
     with open(os.path.join(out, 'audio.txt'), 'w') as f: f.writelines(f"file 'section-{k:02d}.wav'\n" for k in range(1, n + 1))
     final = os.path.join(out, m.OUTPUT)
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', os.path.join(out, 'video.txt'), '-f', 'concat', '-safe', '0', '-i',
-                    os.path.join(out, 'audio.txt'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', final], check=True)
+                    os.path.join(out, 'audio.txt'), '-filter_complex', f'{TONE}[tone];[1:a][tone]amix=inputs=2:duration=first:normalize=0[a]',
+                    '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', final], check=True)
     print('written', final)
 
 def main():
