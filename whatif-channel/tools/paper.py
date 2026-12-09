@@ -1,7 +1,6 @@
-"""Paper-collage look: notebook paper, black ink drawings, one accent colour, cut-out stickers.
+"""Paper-collage look: notebook paper, wobbly ink drawings, one accent colour, cut-paper puppets.
 
-Characters come from stick.py and are pasted on as stickers (white edge, soft shadow).
-Everything here works in 1280x720 picture units.
+Characters come from puppet.py. Everything here works in 1280x720 picture units.
 """
 import math
 import random
@@ -12,7 +11,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-import stick
+import puppet
 
 W, H, FPS = 1280, 720, 24
 PAPER, CARD, INK, WHITE = (233, 227, 214), (247, 243, 233), (28, 27, 31), (252, 250, 244)
@@ -195,21 +194,87 @@ def arrow(d, p0, p1, bend=60, t=1.0, start=0.0, width=5, colour=INK):
             d.line([(ax, ay), (ax - 34 * math.cos(ang + side), ay - 34 * math.sin(ang + side))], fill=colour, width=width * 2)
 
 
+class Pen:
+    """Draws rooms and props by hand: lines wobble, corners overshoot, fills sit slightly off their outline."""
+
+    def __init__(self, d, variant=0):
+        self.d = d
+        self.rng = random.Random(variant * 101 + 7)
+
+    def line(self, pts, w=5, colour=INK, wobble=0.7):
+        out = []
+        for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+            n = max(1, int(math.hypot(x1 - x0, y1 - y0) / 18))
+            out += [(x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n) for i in range(n)]
+        out.append(pts[-1])
+        out = [((x + self.rng.gauss(0, wobble)) * 2, (y + self.rng.gauss(0, wobble)) * 2) for x, y in out]
+        self.d.line(out, fill=colour, width=w * 2, joint="curve")
+        for x, y in (out[0], out[-1]):
+            self.d.ellipse([x - w, y - w, x + w, y + w], fill=colour)
+
+    def box(self, x0, y0, x1, y1, fill=None, w=5, slip=(5, 4)):
+        if fill:
+            self.d.rectangle([(x0 + slip[0]) * 2, (y0 + slip[1]) * 2, (x1 + slip[0]) * 2, (y1 + slip[1]) * 2], fill=fill)
+        o = lambda: self.rng.uniform(0, 5)
+        self.line([(x0 - o(), y0), (x1 + o(), y0)], w)
+        self.line([(x1, y0 - o()), (x1, y1 + o())], w)
+        self.line([(x1 + o(), y1), (x0 - o(), y1)], w)
+        self.line([(x0, y1 + o()), (x0, y0 - o())], w)
+
+    def circle(self, x, y, r, fill=None, w=5, colour=INK, slip=(4, 3)):
+        if fill:
+            self.d.ellipse([(x - r + slip[0]) * 2, (y - r + slip[1]) * 2, (x + r + slip[0]) * 2, (y + r + slip[1]) * 2], fill=fill)
+        start = self.rng.uniform(0, 360)
+        pts = [(x + r * math.cos(math.radians(start + a)), y + r * math.sin(math.radians(start + a))) for a in range(0, 386, 12)]
+        self.line(pts, w, colour, wobble=0.5)
+
+    def hatch(self, x0, y0, x1, y1, gap=12, colour=TONE, w=2):
+        """Slanted pencil shading inside a box."""
+        x = x0 - (y1 - y0)
+        while x < x1:
+            a, b = (max(x, x0), y1 - (max(x, x0) - x)), (min(x + (y1 - y0), x1), y1 - (min(x + (y1 - y0), x1) - x))
+            if a[0] < b[0]:
+                self.line([a, b], w, colour, wobble=0.4)
+            x += gap
+
+
+def ease(u):
+    u = min(max(u, 0), 1)
+    return u * u * (3 - 2 * u)
+
+
+def spring(u):
+    """Overshoots a little and settles: for arms and heads that snap into a pose."""
+    u = min(max(u, 0), 1)
+    return 1 - math.cos(u * math.pi * 1.5) * (1 - u) ** 2 if u < 1 else 1.0
+
+
+def people(img, chars, t, shadow=8):
+    """Draw the puppets for this frame and lay them on the page."""
+    sheet, d = layer()
+    for c in sorted(chars, key=lambda c: c.get("y", puppet.FLOOR)):
+        puppet.puppet(d, t, **c)
+    stick_on(img, puppet.textured(down(sheet)), shadow=shadow)
+
+
 def render(shots, out):
-    """shot: dur, scene(d) draws the room once, chars(t) lists characters,
+    """shot: dur, scene(pen) draws the room, chars(t) lists puppets,
     optional under(img, t), ink(d, t) and over(img, t)."""
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", out],
                           stdin=subprocess.PIPE)
     for n, shot in enumerate(shots):
-        base = paper(3 + n).copy()
-        room, d = layer()
-        shot["scene"](d)
-        room = down(room)
-        base.paste(room, (0, 0), room)
+        bases = []
+        for variant in range(3):                     # the room is drawn three times; cycling them makes the lines breathe
+            base = paper(3 + n).copy()
+            room, d = layer()
+            shot["scene"](Pen(d, variant + n * 10))
+            room = down(room)
+            base.paste(room, (0, 0), room)
+            bases.append(base)
         for i in range(int(shot["dur"] * FPS)):
             t = i / FPS
-            img = base.copy()
+            img = bases[int(t * 5) % 3].copy()
             if "under" in shot:
                 shot["under"](img, t)
             if "ink" in shot:
@@ -217,13 +282,10 @@ def render(shots, out):
                 shot["ink"](d, t)
                 marks = down(marks)
                 img.paste(marks, (0, 0), marks)
-            people, d = layer()
-            for c in sorted(shot["chars"](t), key=lambda c: c.get("y", stick.FLOOR)):
-                stick.character(d, t, **c)
-            stick_on(img, down(people), border=5, shadow=7)
+            people(img, shot["chars"](t), t)
             if "over" in shot:
                 shot["over"](img, t)
-            z = 1 + 0.045 * stick.ease(t / shot["dur"])
+            z = 1 + 0.045 * ease(t / shot["dur"])
             cw, ch = W / z, H / z
             img = img.resize((W, H), Image.LANCZOS, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
             ff.stdin.write(img.tobytes())
