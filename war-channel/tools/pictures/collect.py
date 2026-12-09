@@ -6,7 +6,9 @@ Usage: python3 collect.py navy   photos.json  picks.json pictures_dir
 
 picks.json is a list of {"id": ..., "section": "05-landing", "use": "what it is for"}; id is the photo's id in
 photos.json (navy), its page number in the book (army) or its accession number (truman). A photograph is refused unless the archive's own words say
-it is an official US government photograph (navy) or in the public domain (truman).
+it is an official US government photograph (navy) or in the public domain (truman). A Truman Library picture
+whose record says only that the library knows of no copyright claim is kept but marked "lower certainty";
+a pick may carry an "origin" note saying who took it. Anything the library calls copyrighted is refused.
 Writes pictures_dir/credits.json and pictures_dir/credits.md.
 """
 import json, os, re, shutil, sys
@@ -44,11 +46,16 @@ def army(photos, pick):
 def truman(records, pick):
     r = next((r for r in records.values() if r['accession'] == pick['id']), None)
     if not r: return None, 'not in the list'
-    if 'public domain' not in r['rights'].lower(): return None, 'the library does not call it public domain: ' + r['rights'][:80]
-    if not r.get('file'): return None, 'picture not downloaded'
-    return {'number': 'Truman Library ' + r['accession'], 'caption': (r['title'] + '. ' + r['description']).strip(), 'date': r.get('date', ''),
-            'source_page': r['page'], 'image_url': r['image'], 'src': r['file'], 'archive': 'Harry S. Truman Library & Museum',
-            'rights': 'Public domain (the library\'s statement: "' + r['rights'] + '")'}, ''
+    stated = 'public domain' in r['rights'].lower()
+    if not stated and 'unaware of any copyright' not in r['rights']: return None, 'the library says: ' + r['rights'][:80]
+    f = r.get('file') or os.path.join(os.path.dirname(sys.argv[2]), 'img', r['accession'] + '.jpg')
+    if not os.path.exists(f): return None, 'picture not downloaded'
+    date = r.get('date', '').split(' Harry S.')[0].strip()
+    rights = ('Public domain (the library\'s statement: "' + r['rights'] + '")') if stated else \
+             ('No known copyright, lower certainty (the library\'s statement: "' + r['rights'] + '")' + (' ' + pick['origin'] if pick.get('origin') else ''))
+    return {'number': 'Truman Library ' + r['accession'], 'caption': (r['title'] + '. ' + r['description']).strip() + (' Date given: ' + date + '.' if date else ''),
+            'source_page': r['page'], 'image_url': r['image'], 'src': f, 'archive': 'Harry S. Truman Library & Museum',
+            'rights': rights, 'certain': stated}, ''
 
 def main():
     kind, src, picks, out = sys.argv[1], json.load(open(sys.argv[2])), json.load(open(sys.argv[3])), sys.argv[4]
@@ -68,7 +75,11 @@ def main():
     json.dump(credits, open(fn, 'w'), indent=1, ensure_ascii=False)
     with open(os.path.join(out, 'credits.md'), 'w') as f:
         f.write('# Picture credits\n\nEvery photograph kept in this folder, where it came from, and why it is free to use.\n'
-                'The caption is the archive\'s own; say no more on screen than it says.\n')
+                'The caption is the archive\'s own; say no more on screen than it says.\n\n'
+                'Two classes of rights appear below. "Public domain" means the archive itself says so, or the picture is an official\n'
+                'US Navy, Army or Air Forces photograph. "No known copyright, lower certainty" means the Truman Library says only that it\n'
+                'knows of no copyright claim; those pictures came from US Army headquarters or an official US mission, so the risk is\n'
+                'small, but it is not a guarantee. Any of them can be left out without breaking the video.\n')
         section = None
         for c in credits:
             if c['section'] != section:
