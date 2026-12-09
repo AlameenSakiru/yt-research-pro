@@ -6,13 +6,9 @@ What the Japanese Really Thought When the First Americans Landed
 
 ## Thumbnail
 
-Three candidates in this folder:
+Use `thumbnail-final.jpg`: "They expected monsters" in distressed type on the real photograph of a Japanese man watching the Americans land.
 
-- `thumbnail-photo.jpg`: "They expected monsters" on the real photograph of a Japanese man watching the Americans land. `thumbnail-background.jpg` is the same picture without the words.
-- `thumbnail-illustrated.jpg`: the illustrated face, supplied for the channel.
-- `thumbnail.jpg`: the first version, "They expected the worst" on a dark panel.
-
-Upload two or three with YouTube's "Test & compare" if the channel has it.
+Others kept in this folder for YouTube's "Test & compare": `thumbnail-illustrated.jpg` (the illustrated face), `thumbnail-photo.jpg` (the same photograph with plainer type), `thumbnail.jpg` (the first version). `thumbnail-background.jpg` is the photograph without words.
 
 ## Description
 
