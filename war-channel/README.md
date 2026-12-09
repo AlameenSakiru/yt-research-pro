@@ -53,7 +53,7 @@ These come from the lane study of 159 competitor videos.
 | Title test | (2) Japan Spent Years Fearing This Day. Then the First Americans Stepped Off the Plane. (3) 8 Things That Shocked Japanese Civilians When the Americans Arrived in 1945 |
 | Shape | 8 moments, about 3 minutes each, 22 to 25 minutes |
 | Thumbnail | Real archive photo, the words THEY EXPECTED THE WORST, a small tag JAPAN, AUGUST 1945 |
-| Status | Outline of the 8 moments, with sources, is the next step |
+| Status | Narration written: `episodes/01-first-americans-japan/narration.txt`. Sources, flags and dropped details: `episodes/01-first-americans-japan/sources.md` |
 
 ## The five-video test
 
