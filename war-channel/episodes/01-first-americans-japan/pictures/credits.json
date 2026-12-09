@@ -887,6 +887,18 @@
   "use": "THE photograph: the Emperor and MacArthur, 27 September 1945. Hold it on screen while it is described"
  },
  {
+  "number": "Truman Library 98-2432",
+  "caption": "This modern office building, facing the Imperial Palace moat, is headquarters for General MacArthur and his staff in Tokyo. This modern office building, facing the Imperial Palace moat, is headquarters for General Douglas MacArthur and his staff in Tokyo. From a Scrapbook presented to Postmaster General Robert E. Hannegan on the occasion of his visit to General Headquarters, U. S. Army Forces, Pacific, in Tokyo, Japan, July 1946. (These photographs have also been reproduced in 8x10 size and are placed in the regular photo boxes.) Date given: July 1946.",
+  "source_page": "https://www.trumanlibrary.gov/photograph-records/98-2432",
+  "image_url": "https://catalog.archives.gov/medialz/presidential-libraries/truman/photographs/98/98-2432.jpg",
+  "archive": "Harry S. Truman Library & Museum",
+  "rights": "No known copyright, lower certainty (the library's statement: \"The Library is unaware of any copyright claims to this item; use at your own risk.\") Origin: from a scrapbook of US Army headquarters photographs given to a visiting US official in Tokyo, July 1946.",
+  "certain": false,
+  "file": "10-photo/truman-library-98-2432.jpg",
+  "section": "10-photo",
+  "use": "MacArthur's headquarters across the palace moat: where the letters were sent"
+ },
+ {
   "number": "Truman Library 98-2466",
   "caption": "First Cavalry Division Band in parade in Tokyo. Heavy tanks pass the 7th Cavalry Regimental reviewing stand outside the Imperial Palace, Tokyo, Japan as the 1st Calvary Division band plays a march. From: Scrapbook presented to Postmaster General Robert E. Hannegan on the occasion of his visit to General Headquarters U. S. Army Forces, Pacific in Tokyo, Japan, July 1946. Date given: 1945.",
   "source_page": "https://www.trumanlibrary.gov/photograph-records/98-2466",
@@ -945,5 +957,17 @@
   "file": "11-today/truman-library-2023-428.jpg",
   "section": "11-today",
   "use": "Hiroshima rebuilding, about July 1949"
+ },
+ {
+  "number": "Truman Library 98-141",
+  "caption": "Secretary of State Dean Acheson Signing the Document During the Japanese Peace Treaty Conference. Secretary of State Dean Acheson shown signing the document of his country in the Opera House in San Francisco during the Japanese Peace Treaty Conference. Date given: September 8, 1951.",
+  "source_page": "https://www.trumanlibrary.gov/photograph-records/98-141",
+  "image_url": "https://catalog.archives.gov/medialz/presidential-libraries/truman/photographs/98/98-141.jpg",
+  "archive": "Harry S. Truman Library & Museum",
+  "rights": "Public domain (the library's statement: \"Public Domain - This item is in the public domain and can be used freely without further permission.\")",
+  "certain": true,
+  "file": "11-today/truman-library-98-141.jpg",
+  "section": "11-today",
+  "use": "The peace treaty is signed, San Francisco, September 1951: the occupation ended the following April"
  }
 ]

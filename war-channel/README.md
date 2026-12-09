@@ -53,7 +53,7 @@ These come from the lane study of 159 competitor videos.
 | Title test | (2) Japan Spent Years Fearing This Day. Then the First Americans Stepped Off the Plane. (3) 8 Things That Shocked Japanese Civilians When the Americans Arrived in 1945 |
 | Shape | About 21 minutes as written (2,927 words at 140 words a minute) |
 | Thumbnail | Real archive photo, the words THEY EXPECTED THE WORST, a small tag JAPAN, AUGUST 1945 |
-| Status | Narration, fourth draft (told through Japanese diaries and memories): `episodes/01-first-americans-japan/narration.txt`. Sources, flags and dropped details: `episodes/01-first-americans-japan/sources.md`. Picture plan and pronunciation guide: `episodes/01-first-americans-japan/visuals.md`. Voiceover script in 12 sections: `episodes/01-first-americans-japan/voiceover-script.docx`. Voice recorded 9 December 2026 (18 min 54 s) and cut into `episodes/01-first-americans-japan/voice/01.mp3` to `12.mp3` |
+| Status | Narration, fourth draft (told through Japanese diaries and memories): `episodes/01-first-americans-japan/narration.txt`. Sources, flags and dropped details: `episodes/01-first-americans-japan/sources.md`. Picture plan and pronunciation guide: `episodes/01-first-americans-japan/visuals.md`. Voiceover script in 12 sections: `episodes/01-first-americans-japan/voiceover-script.docx`. Voice recorded 9 December 2026 (18 min 54 s) and cut into `episodes/01-first-americans-japan/voice/01.mp3` to `12.mp3`. Pictures collected 9 December 2026: 84 archive photographs and 5 maps in `episodes/01-first-americans-japan/pictures/`, each with a 1920 by 1080 version in `pictures/framed/`; rights and captions in `pictures/credits.md`; all of them at a glance in `pictures/contact-sheet.jpg` |
 
 ## The five-video test
 
@@ -92,4 +92,4 @@ Menu names can differ a little between phone and computer.
 ## Still open
 
 - **Narration voice.** No voice tool is connected to this workspace. Either you record the narration, or a voice service key is added in the environment's settings.
-- **Archive pictures.** The archive websites are not reachable from this workspace yet. They need to be allowed before pictures for video 1 can be collected.
+- **Archive pictures.** Video 1's pictures come from three sources that answer from this workspace: the US Navy's online photo library and the US Army's pictorial record (both on the ibiblio mirror), and the Truman Library. Wikimedia Commons refuses downloads from here until a contact address is set as `PICTURE_CONTACT` in the environment's settings; 444 candidates found there are listed in `episodes/01-first-americans-japan/pictures/candidates.json` and would fill the remaining gaps (a Tokyo crowd at the broadcast, wartime posters, ration queues, school lunches).
