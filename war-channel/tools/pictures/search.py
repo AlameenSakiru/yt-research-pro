@@ -7,7 +7,9 @@ Writes out_dir/candidates.json and small thumbnails in out_dir/thumbs/.
 import json, os, re, sys, time, html, urllib.parse, urllib.request, urllib.error
 
 API = 'https://commons.wikimedia.org/w/api.php'
-UA = 'history-video-research/1.0 (picture licence check)'
+# The archive asks automated programs to give a contact. It is read from the PICTURE_CONTACT
+# environment variable, set by the channel owner, so that no address is written into this repository.
+UA = 'SeenFromTheOtherSide-picture-research/1.0 (%s) python-urllib' % (os.environ.get('PICTURE_CONTACT') or 'no contact set')
 
 def get(url, binary=False):
     """One polite request. Waits as long as the site asks when it says to slow down."""

@@ -2,12 +2,14 @@
 
 Usage: python3 fetch.py candidates.json picks.json out_dir
 picks.json is a list of {"id": candidate id, "section": "01-road", "use": "what it shows / where it goes"}.
-Pictures are saved at up to 2560 pixels wide. Writes out_dir/credits.md and out_dir/credits.json.
+Pictures are saved at up to 1920 pixels wide (one of the archive's standard sizes). Writes out_dir/credits.md and out_dir/credits.json.
 """
 import json, os, re, sys, time, urllib.request, urllib.error
 from sheet import licence_class
 
-UA = 'history-video-research/1.0 (picture licence check)'
+# The archive asks automated programs to give a contact. It is read from the PICTURE_CONTACT
+# environment variable, set by the channel owner, so that no address is written into this repository.
+UA = 'SeenFromTheOtherSide-picture-research/1.0 (%s) python-urllib' % (os.environ.get('PICTURE_CONTACT') or 'no contact set')
 
 def download(url, fn):
     for attempt in range(5):
@@ -30,9 +32,9 @@ def main():
         c = cands[p['id']]; sec = p['section']; n[sec] = n.get(sec, 0) + 1
         ext = os.path.splitext(c['title'])[1].lower() or '.jpg'
         os.makedirs(os.path.join(out, sec), exist_ok=True)
-        fn = os.path.join(out, sec, f"{sec[:2]}-{n[sec]:02d}{'.jpg' if ext in ('.tif', '.tiff', '.png', '.jpeg') and c['w'] > 2560 else ext}")
+        fn = os.path.join(out, sec, f"{sec[:2]}-{n[sec]:02d}{'.jpg' if ext in ('.tif', '.tiff', '.png', '.jpeg') and c['w'] > 1920 else ext}")
         original = re.sub(r'/thumb(/.+)/[^/]+$', r'\1', c['thumb'])
-        big = c['thumb'].replace('/320px-', '/2560px-') if (c['w'] or 0) > 2560 else original
+        big = re.sub(r'/\d+px-', '/1920px-', c['thumb']) if (c['w'] or 0) > 1920 else original
         if not os.path.exists(fn):
             size = download(big, fn)
             if not size and big != original: size = download(original, fn)
