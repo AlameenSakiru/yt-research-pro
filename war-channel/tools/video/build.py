@@ -143,21 +143,31 @@ def card(spec, root):
             block(d, lines, font, step, 0, 780, SOFT, centre=W / 2)
     return im
 
+BAND = 100   # height of the still caption strip at the foot of a photograph
+
 def plate(path, cap=None):
-    """A photograph on the paper background, with an optional caption under it. Returns the frame and the photo's box."""
+    """A photograph on the paper background. Returns the frame, the photo's box, and the caption strip (or None).
+
+    The strip is pasted on after the zoom, so the caption stays still and whole while the photograph moves above it."""
     im = ImageOps.exif_transpose(Image.open(path)).convert('RGB')
-    scale = min(1780 / im.width, (930 if cap else 1000) / im.height, 2.4)
+    room = H - BAND if cap else H
+    scale = min(1700 / im.width, (room - 100) / im.height, 2.4)
     im = im.resize((round(im.width * scale), round(im.height * scale)), Image.LANCZOS)
-    bg = texture(PAPER); x = (W - im.width) // 2; y = (H - im.height - (64 if cap else 0)) // 2
+    bg = texture(PAPER); x = (W - im.width) // 2; y = (room - im.height) // 2
+    strip = None
+    if cap:
+        strip = bg.crop((0, H - BAND - 24, W, H)); d = ImageDraw.Draw(strip); size = 38
+        while d.textlength(cap, font=F(TYPE, size)) > W - 160 and size > 26: size -= 2
+        font = F(TYPE, size); d.text(((W - d.textlength(cap, font=font)) / 2, 24 + (BAND - size) / 2 - 8), cap, font=font, fill=SOFT)
+        fade = Image.new('L', strip.size, 255); fd = ImageDraw.Draw(fade)
+        for i in range(24): fd.line([(0, i), (W, i)], fill=round(255 * i / 24))
+        strip.putalpha(fade)
     shadow = Image.new('L', (W, H), 0)
     ImageDraw.Draw(shadow).rectangle([x + 10, y + 14, x + im.width + 10, y + im.height + 14], fill=120)
     bg.paste(Image.new('RGB', (W, H), (60, 50, 40)), (0, 0), shadow.filter(ImageFilter.GaussianBlur(14)))
     d = ImageDraw.Draw(bg); d.rectangle([x - 6, y - 6, x + im.width + 5, y + im.height + 5], fill=(250, 247, 240), outline=INK, width=1)
     bg.paste(im, (x, y))
-    if cap:
-        font = F(TYPE, 38); tw = d.textlength(cap, font=font)
-        d.text((max(50, min(x, W - 50 - tw)), y + im.height + 24), cap, font=font, fill=SOFT)
-    return bg, (x, y, x + im.width, y + im.height)
+    return bg, (x, y, x + im.width, y + im.height), strip
 
 # ---------------------------------------------------------------- timing
 
@@ -206,13 +216,14 @@ def schedule(ep, m):
 class Shot:
     def __init__(self, ep, m, row, end, index):
         self.t0, kind, ref, opts, _ = row; self.t1 = end + MIX; self.kind = kind
+        self.strip = None
         if kind == 'card':
             self.im = card(m.CARDS[ref], ep); a, b, focus = 1.0, 1.02, (W / 2, H / 2)
         elif kind == 'map':
             self.im = Image.open(os.path.join(ep, 'pictures', 'maps', ref)).convert('RGB').resize((W, H), Image.LANCZOS)
             fx, fy = opts.get('focus', (0.5, 0.5)); a, b, focus = 1.0, opts.get('zoom', 1.12), (fx * W, fy * H)
         else:
-            cap = opts.get('cap', m.CAPTIONS.get(ref)); self.im, box = plate(os.path.join(ep, 'pictures', ref), cap)
+            cap = opts.get('cap', m.CAPTIONS.get(ref)); self.im, box, self.strip = plate(os.path.join(ep, 'pictures', ref), cap)
             long = self.t1 - self.t0 > 12; z = opts.get('zoom', 1.11 if long else 1.07)
             fx, fy = opts.get('focus', (0.5, 0.5)); focus = (box[0] + fx * (box[2] - box[0]), box[1] + fy * (box[3] - box[1]))
             a, b = (z, 1.0) if opts.get('out') or (index % 2 and 'focus' not in opts) else (opts.get('start', 1.0), z)
@@ -223,7 +234,9 @@ class Shot:
         k = (s - 1.0) / max(1e-6, max(self.a, self.b) - 1.0) if max(self.a, self.b) > 1 else 0   # drift toward the focus as the zoom deepens
         cx = W / 2 + (self.focus[0] - W / 2) * k; cy = H / 2 + (self.focus[1] - H / 2) * k
         x0 = min(max(0.0, cx - w / 2), W - w); y0 = min(max(0.0, cy - h / 2), H - h)
-        return self.im.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h))
+        out = self.im.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h))
+        if self.strip is not None: out.paste(self.strip, (0, H - self.strip.height), self.strip)
+        return out
 
 def render(ep, m, sched, k, out):
     total, rows = sched[k]; n = round(total * FPS); paper = Image.new('RGB', (W, H), PAPER)
