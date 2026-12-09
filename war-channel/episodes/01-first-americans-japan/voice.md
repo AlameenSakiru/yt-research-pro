@@ -14,4 +14,4 @@ On the thirtieth of August, nineteen forty-five, a line of worn-out cars left a 
 
 ## Text to generate
 
-`narration.docx` (or `narration.txt`): 2,927 words, 16,534 characters, no headings or notes, so every word in it is meant to be spoken.
+`voiceover-script.docx`: 12 sections, 2,927 words. Paste only the shaded box of each section and save one audio file per section, 01.mp3 to 12.mp3. The file is rebuilt from `narration.txt` with `war-channel/tools/voiceover_script.js`.
