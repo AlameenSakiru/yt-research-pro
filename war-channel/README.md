@@ -51,9 +51,9 @@ These come from the lane study of 159 competitor videos.
 | --- | --- |
 | Title | What the Japanese Really Thought When the First Americans Landed |
 | Title test | (2) Japan Spent Years Fearing This Day. Then the First Americans Stepped Off the Plane. (3) 8 Things That Shocked Japanese Civilians When the Americans Arrived in 1945 |
-| Shape | About 20 and a half minutes as written (2,903 words at 140 words a minute) |
+| Shape | About 21 minutes as written (2,927 words at 140 words a minute) |
 | Thumbnail | Real archive photo, the words THEY EXPECTED THE WORST, a small tag JAPAN, AUGUST 1945 |
-| Status | Narration, third draft (told through Japanese diaries and memories): `episodes/01-first-americans-japan/narration.txt`. Sources, flags and dropped details: `episodes/01-first-americans-japan/sources.md` |
+| Status | Narration, fourth draft (told through Japanese diaries and memories): `episodes/01-first-americans-japan/narration.txt`. Sources, flags and dropped details: `episodes/01-first-americans-japan/sources.md`. Picture plan and pronunciation guide: `episodes/01-first-americans-japan/visuals.md` |
 
 ## The five-video test
 
