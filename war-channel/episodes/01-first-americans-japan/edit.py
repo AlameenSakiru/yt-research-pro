@@ -109,7 +109,7 @@ CAPTIONS = {
     '06-hiroshima/truman-library-61-54.jpg': 'Hiroshima, 1945', '06-hiroshima/truman-library-98-2460.jpg': 'Hiroshima, 1945',
     '06-hiroshima/truman-library-98-2461.jpg': 'Hiroshima, 1945', '06-hiroshima/truman-library-2023-509.jpg': 'Hiroshima, 1945',
     '06-hiroshima/truman-library-2023-510.jpg': 'A ruined church in Hiroshima, 1945',
-    '06-hiroshima/truman-library-2018-161.jpg': 'Hiroshima. The concrete building in the distance is the railway station',
+    '06-hiroshima/truman-library-98-2459.jpg': 'Hiroshima from the air, 1945', '06-hiroshima/truman-library-2023-507.jpg': 'Hiroshima, about 1946',
     '07-boys/truman-library-2009-123.jpg': 'Children in Tokyo, 1945', '07-boys/truman-library-2009-116.jpg': 'Children playing in Tokyo, 1945',
     '07-boys/truman-library-2018-158.jpg': 'Children among war-damaged buildings',
     '07-boys/truman-library-2015-3112.jpg': 'Japanese boys around an American jeep, 1945',
@@ -136,7 +136,7 @@ CAPTIONS = {
 
 ROAD = dict(focus=(0.45, 0.52))
 MAN = '05-landing/the-war-against-japan-p-459.jpg'
-JEEP = '07-boys/truman-library-2015-3112.jpg'
+BOYS = '07-boys/truman-library-2009-123.jpg'
 PHOTO = '10-photo/truman-library-98-2431.jpg'
 
 SHOTS = [
@@ -154,7 +154,7 @@ SHOTS = [
         ('15', 'photo', '05-landing/the-war-against-japan-p-458-1.jpg'),
         ('17', 'photo', '04-waiting/truman-library-2009-105.jpg'),
         ('17:A doctor', 'photo', '06-hiroshima/truman-library-98-2460.jpg'),
-        ('17:And two small boys', 'photo', JEEP),
+        ('17:And two small boys', 'photo', BOYS),
         ('19', 'card', 's-fear'),
         ('21', 'map', 'map-road-to-yokohama.png', ROAD),
         ('23', 'card', 'd-15aug'),
@@ -232,15 +232,15 @@ SHOTS = [
         ('115', 'photo', '06-hiroshima/truman-library-2023-509.jpg'),
         ('117', 'photo', '06-hiroshima/truman-library-2023-510.jpg'),
         ('119', 'photo', '06-hiroshima/truman-library-98-2461.jpg'),
-        ('121', 'photo', '06-hiroshima/truman-library-2018-161.jpg'),
-        ('123', 'photo', '07-boys/truman-library-2009-123.jpg'),
+        ('121', 'photo', '06-hiroshima/truman-library-98-2459.jpg'),
+        ('123', 'photo', '07-boys/truman-library-2009-116.jpg'),
     ],
     [   # 07 Two boys
         ('125', 'map', 'map-hiroshima-kure-fukuyama.png', dict(focus=(0.33, 0.45))),
         ('125:The police had instructions', 'card', 'n-police'),
-        ('127', 'photo', '07-boys/truman-library-2018-158.jpg'),
+        ('127', 'photo', BOYS),
         ('129', 'card', 'n-yokota'),
-        ('129:After the Americans came', 'photo', JEEP),
+        ('129:After the Americans came', 'photo', BOYS, dict(focus=(0.6, 0.6), zoom=1.3)),
         ('131', 'card', 'q-yokota'),
         ('133', 'card', 'n-hironaka'),
         ('133:When an American truck', 'photo', '06-hiroshima/truman-library-61-54.jpg'),
@@ -309,8 +309,8 @@ SHOTS = [
         ('213', 'photo', '04-waiting/truman-library-98-2473.jpg'),
         ('215', 'card', 'title'),
         ('217', 'photo', '09-hunger/the-war-against-japan-p-447-1.jpg'),
-        ('217:A doctor in Hiroshima', 'photo', '06-hiroshima/truman-library-2018-161.jpg'),
-        ('217:One boy held', 'photo', JEEP),
+        ('217:A doctor in Hiroshima', 'photo', '06-hiroshima/truman-library-2023-507.jpg'),
+        ('217:One boy held', 'photo', BOYS),
         ('219', 'card', 's-relief'),
         ('221', 'photo', MAN, dict(focus=(0.55, 0.7), zoom=1.3)),
         ('223:subscribe to the channel', 'card', 'end'),
