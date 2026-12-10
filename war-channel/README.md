@@ -93,3 +93,7 @@ Menu names can differ a little between phone and computer.
 
 - **Narration voice.** No voice tool is connected to this workspace. Either you record the narration, or a voice service key is added in the environment's settings.
 - **Archive pictures.** Video 1's pictures come from three sources that answer from this workspace: the US Navy's online photo library and the US Army's pictorial record (both on the ibiblio mirror), and the Truman Library. Wikimedia Commons refuses downloads from here until a contact address is set as `PICTURE_CONTACT` in the environment's settings; 444 candidates found there are listed in `episodes/01-first-americans-japan/pictures/candidates.json` and would fill the remaining gaps (a Tokyo crowd at the broadcast, wartime posters, ration queues, school lunches).
+
+## Channel checks
+
+The channel is live at `@SeenFromTheOtherSide`; video 1 went up on 9 December 2026. `python3 tools/channel/check.py @SeenFromTheOtherSide channel-log.csv` (run from `war-channel/`) reads the channel's public page and appends each video's views to `channel-log.csv`. It sees only what any visitor sees: views and, once shown, subscribers. Watch hours, click-through rate and retention are only in YouTube Studio.
