@@ -66,8 +66,12 @@ Five videos, then a decision, using the rule from `reports/How to hit the target
 | All under 1,000 | Stop and switch |
 
 Videos 2 to 5 are chosen one at a time, each checked on YouTube first the way video 1 was.
-Candidates so far: Soviet and American soldiers meeting at the Elbe in April 1945; when Japan's
-sailors realised what they were up against.
+
+## Video 2
+
+The meeting of Soviet and American soldiers on the Elbe, 25 April 1945, told from the Soviet side. Chosen 10 December 2026 (`episodes/02-elbe/research/topic-check.md`). Research brief, with every moment marked by how far it is checked: `episodes/02-elbe/research/brief.md`. Working notes beside it: `soviet-side.md`, `timeline-and-aftermath.md`, `pictures.md`. Next: script.
+
+Still in reserve: when Japan's sailors realised what they were up against.
 
 ## Who does what
 
