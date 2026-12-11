@@ -69,7 +69,7 @@ Videos 2 to 5 are chosen one at a time, each checked on YouTube first the way vi
 
 ## Video 2
 
-The meeting of Soviet and American soldiers on the Elbe, 25 April 1945, told from the Soviet side. Chosen 10 December 2026 (`episodes/02-elbe/research/topic-check.md`). Research brief, with every moment marked by how far it is checked: `episodes/02-elbe/research/brief.md`. Working notes beside it: `soviet-side.md`, `timeline-and-aftermath.md`, `pictures.md`. Research closed 11 December 2026 (brief marked FINAL). Script written 11 December 2026: `episodes/02-elbe/narration.txt` (3,089 words, about 20 minutes, 12 sections), sources in `sources.md`, picture plan in `visuals.md`, voiceover script for ElevenLabs in `voiceover-script.docx` (built with `node tools/voiceover_script.js episodes/02-elbe`). Next: record the voice.
+The meeting of Soviet and American soldiers on the Elbe, 25 April 1945, told from the Soviet side. Chosen 10 December 2026 (`episodes/02-elbe/research/topic-check.md`). Research brief, with every moment marked by how far it is checked: `episodes/02-elbe/research/brief.md`. Working notes beside it: `soviet-side.md`, `timeline-and-aftermath.md`, `pictures.md`. Research closed 11 December 2026 (brief marked FINAL). Script written 11 December 2026: `episodes/02-elbe/narration.txt` (3,089 words, about 20 minutes, 12 sections), sources in `sources.md`, picture plan in `visuals.md`, voiceover script for ElevenLabs in `voiceover-script.docx` (built with `node tools/voiceover_script.js episodes/02-elbe`). Voice recorded 11 December 2026 (20 min 1 s, one take) and cut into `episodes/02-elbe/voice/01.mp3` to `12.mp3`. Next: pictures, maps and the edit.
 
 Still in reserve: when Japan's sailors realised what they were up against.
 
