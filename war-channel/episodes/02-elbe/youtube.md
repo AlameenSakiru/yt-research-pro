@@ -8,7 +8,7 @@ Search the exact title on YouTube the day before publishing (channel rule 4). If
 
 ## Thumbnail
 
-Not made yet. The strongest picture for it is `pictures/08-salvos/truman-library-63-533.jpg` (American and Soviet soldiers, men and women, dancing at Torgau under a banner of the First Ukrainian Front).
+See `thumbnail.md` (brief) and `thumbnail-background-handshake.jpg` (background, 1280 by 720).
 
 ## Description
 
