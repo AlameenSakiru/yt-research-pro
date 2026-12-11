@@ -114,7 +114,6 @@ CAPTIONS = {
     '02-squeeze/the-last-offensive-p-424.jpg': 'An American patrol in the rubble of Nuremberg, April 1945',
     '02-squeeze/the-last-offensive-p-388.jpg': 'American infantry in the race to the Elbe, April 1945',
     '02-squeeze/the-last-offensive-p-382.jpg': 'German prisoners head for the rear as American armour advances, April 1945',
-    '02-squeeze/truman-library-99-842.jpg': 'The Soviet drive on Berlin, followed on a map in Washington, January 1945',
     '03-wrong-river/truman-library-97-2032.jpg': 'A US Army bridge across the Elbe, further north, 19 April 1945',
     '06-bridge/the-last-offensive-p-455.jpg': 'Lieutenant Robertson (left) shows General Eisenhower the flag he waved at the Elbe',
     '07-ride/the-last-offensive-p-369.jpg': 'German soldiers on their way to a prisoner-of-war camp, without a guard, April 1945',
@@ -128,8 +127,6 @@ CAPTIONS = {
     '10-film/truman-library-2017-1093.jpg': 'Soviet soldiers in Berlin, July 1945',
     '10-film/truman-library-64-374.jpg': 'Truman, Churchill and Stalin at Potsdam, 25 July 1945',
     '10-film/truman-library-63-1457-24.jpg': 'American and Soviet chiefs of staff at Potsdam, July 1945',
-    '10-film/truman-library-2007-44.jpg': 'A Soviet soldier in Berlin, 1945',
-    '10-film/truman-library-2007-52.jpg': 'Soviet soldiers in Berlin, 1945',
     'maps/truman-library-m1785.jpg': 'The two fronts on 24 April 1945: a US Army newsmap',
     'maps/the-last-offensive-map-7.jpg': 'The patrols of 25 April 1945, from the US Army’s official history',
 }
@@ -138,6 +135,7 @@ FLAGS, GENS, BRIDGE = '01-bridge/the-last-offensive-p-377.jpg', '01-bridge/the-s
 DANCE, ROB, HODGES = '08-salvos/truman-library-63-533.jpg', '06-bridge/the-last-offensive-p-455.jpg', '07-ride/the-last-offensive-p-457.jpg'
 WALK, POWS, JEEP, TOAST = '07-ride/the-last-offensive-p-369.jpg', '07-ride/the-last-offensive-p-371.jpg', '09-medal/truman-library-63-526.jpg', '09-medal/truman-library-63-512.jpg'
 CART, CART2, GUARD = '10-film/truman-library-2017-1092.jpg', '10-film/truman-library-2017-1093.jpg', '10-film/truman-library-63-1454-45.jpg'
+POTSDAM = '10-film/truman-library-64-374.jpg'
 NEWSMAP, MAP7 = 'maps/truman-library-m1785.jpg', 'maps/the-last-offensive-map-7.jpg'
 TORGAU = dict(focus=(0.533, 0.175), zoom=1.3)       # on map-elbe-*.png
 STREHLA = dict(focus=(0.74, 0.72), zoom=1.35)
@@ -173,7 +171,7 @@ SHOTS = [
         ('29:And two armies', 'photo', '02-squeeze/the-last-offensive-p-388.jpg'),
         ('31', 'card', 'd-20apr'),
         ('31:When Soviet troops met', 'card', 'p-rockets'),
-        ('33', 'photo', '02-squeeze/truman-library-99-842.jpg'),
+        ('33', 'map', 'map-europe-april-1945.png', dict(focus=(0.62, 0.47), zoom=1.45)),
         ('35', 'card', 'n-goloborodko'),
         ('35:Green rockets would mean', 'card', 'p-rockets'),
         ('37', 'card', 'n-baklanov'),
@@ -275,7 +273,7 @@ SHOTS = [
     ],
     [   # 08 Twenty-four salvos
         ('157', 'card', 'd-27apr'),
-        ('159', 'photo', '02-squeeze/truman-library-99-842.jpg', dict(focus=(0.6, 0.4), zoom=1.2)),
+        ('159', 'photo', POTSDAM, dict(focus=(0.55, 0.62), zoom=1.7)),
         ('159:and that evening', 'card', 'num-salute'),
         ('161', 'photo', DANCE),
         ('163', 'card', 'n-four'),
@@ -296,18 +294,18 @@ SHOTS = [
     [   # 10 The film
         ('181', 'map', 'map-july-1945-pullback.png', dict(focus=(0.58, 0.55), zoom=1.2)),
         ('181:and Torgau lay', 'photo', GUARD),
-        ('183', 'photo', '10-film/truman-library-64-374.jpg'),
+        ('183', 'photo', POTSDAM),
         ('185', 'card', 'd-march49'),
         ('185:It was made at Mosfilm', 'card', 'n-aleks'),
         ('187', 'card', 'n-film'),
         ('189', 'card', 'num-24m'),
         ('189:It won a Stalin Prize', 'photo', '10-film/truman-library-63-1457-24.jpg'),
         ('191', 'photo', DANCE, dict(zoom=1.2)),
-        ('191:Now they were being told', 'photo', '10-film/truman-library-2007-44.jpg'),
+        ('191:Now they were being told', 'photo', HODGES, dict(focus=(0.45, 0.6), zoom=1.25)),
         ('193', 'card', 'q-mosfilm'),
     ],
     [   # 11 Ten years on
-        ('195', 'photo', '10-film/truman-library-2007-52.jpg'),
+        ('195', 'photo', POTSDAM, dict(focus=(0.62, 0.62), zoom=2.0)),
         ('197', 'card', 'd-1955'),
         ('197:Silvashko wrote', 'photo', CART2, dict(out=True)),
         ('199', 'card', 'q-unkind'),

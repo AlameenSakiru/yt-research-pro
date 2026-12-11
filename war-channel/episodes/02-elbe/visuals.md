@@ -5,7 +5,7 @@ Rights and sources for every item are in `research/pictures.md` (numbers like #5
 | Section | On screen |
 |---|---|
 | 01 The broken bridge | Open on the Torgau bridge and river from the AAF colour film (F1) or the Army's Torgau stills; the "East Meets West" sign photo of Robertson and Silvashko (#8) when his name is said. Text card for the armband trap. For the 1949 film, a dark title card only. The list of people over F1 faces |
-| 02 Red and green | Drawn map 1 (Europe, 25 April). Newsmap of 30 April 1945 (Truman M1785). Text card for the directive: red rockets, green rockets. Morgenthau's map of the Soviet drive (Truman 99-842, lower certainty). Text card for Olshansky's words |
+| 02 Red and green | Drawn map 1 (Europe, 25 April). Newsmap of 30 April 1945 (Truman M1785). Text card for the directive: red rockets, green rockets. Text card for Olshansky's words |
 | 03 The wrong river | The US Army's Truman Bridge on the Elbe, 19 April (Truman 97-2032). Drawn map 2: the Mulde stop line, the 5-mile limit, Leckwitz, Strehla, Kreinitz, Torgau. *The Last Offensive* Map 7 as a still. Text card for the official-history line. No pictures of the dead: river and map only |
 | 04 Mud and no helmets | F1 colour film of Soviet soldiers (note: no helmets in many shots). Text cards for Olshansky's and Goloborodko's words. A Willys jeep still from video 1's set or F2 when the jeeps are mentioned. Slow push on a sunny river shot for "walked upright" |
 | 05 Lilac | F1 shots of Soviet women soldiers. Text card for her words. A neutral card for "No shooting, no wounded, no dead." Subscribe ask over the river |
