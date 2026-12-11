@@ -126,3 +126,25 @@ No US government picture of a veterans' reunion was found: not the 1955 Torgau v
 4. No Army–Navy Screen Magazine issue covering the link-up was found. United News (OWI) issues for late April and early May 1945 still need checking in the NARA catalog (RG 208, UN series).
 5. Commons (rate-limited), the Library of Congress (rate-limited), archive.org, USHMM, the Eisenhower Library and history.army.mil all need a second pass once they can be reached, or by hand.
 6. Not yet found: US government pictures of the 1955 to 1990 reunions, or a present-day Torgau picture under a free licence.
+
+## 7. Final pass, 11 December 2026: second Truman Library search
+
+Searched: Elbe, Torgau, Russian soldiers, Russian officers, Soviet soldiers, Strehla, link-up, Konev, Russian troops Germany 1945, refugees. Rights statements read from each record page. Images are the catalog.archives.gov JPEGs at `https://catalog.archives.gov/medialz/presidential-libraries/truman/photographs/<series>/<id>.jpg`.
+
+| What it shows (archive caption, shortened) | Truman ID | Date | Rights | Use in the video |
+|---|---|---|---|---|
+| US Army Engineers' treadway bridge across the Elbe, named the "Truman Bridge" | 97-2032 | 19 April 1945 | PD | The Americans reach the river and stop: the halt line |
+| Molotov greeted at Washington airport by Stettinius, with Gromyko | 99-836 | 22 April 1945 | LC | The same week, the alliance is already straining |
+| Molotov leaving the White House after his second meeting with Truman | 99-837 | 23 April 1945 | LC | Truman's sharp talk with Molotov, two days before the river |
+| Morgenthau at his office map of the Soviet drive on Berlin | 99-842 | 24 January 1945 | LC | Opening: the two armies closing in from east and west |
+| Soviet soldiers guarding the entrance to Cecilienhof, Potsdam | 63-1454-45 | 16 July 1945 | PD | Soviet soldiers seen by Americans, summer 1945 |
+| Two Soviet soldiers on a horse-drawn wagon near Berlin | 2017-1092 | July 1945 | PD | Ordinary Red Army men after the war (no faces from the Elbe needed) |
+| Two Soviet soldiers on a cart passing a Soviet monument, Tiergarten | 2017-1093 | July 1945 | PD | Same |
+| Soviet soldiers on the steps of the Kaiser memorial, Berlin | 2007-52 | c. July 1945 | LC (private donor snapshot; library knows of no claim) | Optional |
+| An armed Soviet soldier watching Berlin civilians | 2007-44 | c. July 1945 | LC (as above) | Optional: the occupation |
+| Truman, Churchill and Stalin in the Cecilienhof garden | 64-374 | 25 July 1945 | PD | The leaders' table: three months after the handshake |
+| US and Soviet chiefs of staff meeting at Potsdam (Antonov, Marshall, Arnold, King) | 63-1457-24 | 27 July 1945 | PD | The last time the two armies planned together |
+
+Not usable from this search: 2003-148/149 (Truman Bridge sign, 1975, copyrighted), the Berlin July 1945 WAC and Fourth of July pictures 63-409, 63-421, 63-422, 63-427, 63-440, 63-446 (all marked copyrighted).
+
+Still no public-domain still of Kotzebue's patrol at Strehla, of Reinhardt and Rusakov, of German refugees on the Elbe, or of any reunion. The script covers those moments with maps, the AAF colour film (18-SFP-9149), the Army's posed-meeting print and the book's words, read over the river and bridge pictures. Section 6 keeps the hand-search list for the National Archives if more is wanted later.
