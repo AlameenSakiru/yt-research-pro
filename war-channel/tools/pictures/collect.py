@@ -5,7 +5,7 @@ Usage: python3 collect.py navy   photos.json  picks.json pictures_dir
        python3 collect.py truman records.json picks.json pictures_dir
 
 picks.json is a list of {"id": ..., "section": "05-landing", "use": "what it is for"}; id is the photo's id in
-photos.json (navy), its page number in the book (army) or its accession number (truman). A photograph is refused unless the archive's own words say
+photos.json (navy), its page number in the book or its id in photos.json (army; a photo may name its "book") or its accession number (truman). A photograph is refused unless the archive's own words say
 it is an official US government photograph (navy) or in the public domain (truman). A Truman Library picture
 whose record says only that the library knows of no copyright claim is kept but marked "lower certainty";
 a pick may carry an "origin" note saying who took it. Anything the library calls copyrighted is refused.
@@ -40,7 +40,7 @@ def army(photos, pick):
     p = next((p for p in photos if p['id'] == pick['id']), None)
     if not p: return None, 'not in the list'
     return {'number': p['photo_number'], 'caption': p['caption'], 'source_page': p['page'], 'image_url': p['image'], 'src': p['file'],
-            'archive': 'US Army Center of Military History, "The War Against Japan" (United States Army in World War II, Pictorial Record), ibiblio mirror',
+            'archive': 'US Army Center of Military History, "' + p.get('book', 'The War Against Japan') + '" (United States Army in World War II' + ('' if p.get('book') else ', Pictorial Record') + '), ibiblio mirror',
             'rights': 'Public domain: ' + p['service'] + ' photograph from Department of Defense files (the book\'s acknowledgements), a work of the US government'}, ''
 
 def truman(records, pick):

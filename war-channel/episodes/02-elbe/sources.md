@@ -2,7 +2,7 @@
 
 Title (working): They Shook Hands on the Elbe. Four Years Later, Moscow Made Them Enemies.
 
-Narration: `narration.txt`, first full draft, 11 December 2026. It is 3,089 words: about 20 minutes 20 seconds at video 1's real pace (152 words a minute), or 22 at a slow documentary pace. Twelve sections; the first subscribe ask comes at about 9 minutes, the second at the end. Reading directions and the pronunciation list are in `voiceover.json` and `voiceover-script.docx`.
+Narration: `narration.txt`, first full draft, 11 December 2026. It is 3,085 words: about 20 minutes 20 seconds at video 1's real pace (152 words a minute), or 22 at a slow documentary pace. Twelve sections; the first subscribe ask comes at about 9 minutes, the second at the end. Reading directions and the pronunciation list are in `voiceover.json` and `voiceover-script.docx`.
 
 All research is in `research/` (the brief is marked FINAL). "Book" below means **Встреча на Эльбе. Воспоминания советских и американских ветеранов** (*Meeting on the Elbe: recollections of Soviet and American veterans*), compiled by S. Krasilshchik and M. Scott, Moscow, Progress, 1988 (the Russian edition of *Yanks Meet Reds*), read from the scan on militera.lib.ru. **All quotations from Soviet veterans are our own English translations of that book.** American quotations come only from English originals.
 
