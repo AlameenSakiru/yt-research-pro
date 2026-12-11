@@ -52,7 +52,7 @@ Was someone in your family at the Elbe in April 1945, on either bank? Tell us ab
 ## Tags
 
 ```
-elbe day, meeting on the elbe, torgau 1945, elbe day 1945, soviet and american soldiers, red army, soviet soldiers, us army ww2, world war 2, ww2 history, ww2 documentary, eastern front, end of ww2 in europe, april 1945, battle of berlin, cold war, cold war history, stalin, soviet propaganda film, history documentary, seen from the other side
+elbe day, meeting on the elbe, torgau 1945, elbe river, soviet and american soldiers, americans meet russians, red army, soviet soldiers, us army, 69th infantry division, world war 2, ww2, wwii, ww2 history, ww2 documentary, eastern front, end of ww2, april 1945, 1945, battle of berlin, cold war, cold war history, soviet union, ussr, stalin, soviet propaganda, russian history, military history, history documentary, veterans stories
 ```
 
 ## Settings on the upload page
