@@ -13,9 +13,11 @@ Not made yet. The strongest picture for it is `pictures/08-salvos/truman-library
 ## Description
 
 ```
-On 25 April 1945, a young Soviet lieutenant watched strangers climb onto a broken bridge over the river Elbe. That morning, German soldiers on the same bridge had pretended to surrender, then opened fire. This time it was the Americans.
+On 25 April 1945, Soviet and American soldiers met on the river Elbe near Torgau, and the war in Europe was cut in two. This is that day told from the eastern bank, through the words of the Red Army men who were there.
 
-This is the meeting on the Elbe, told from the eastern bank: a signaller embarrassed by the mud on his uniform, a nurse with a bunch of lilac, a company commander who could only talk with a map, and four men who rode off in an American jeep and were questioned for it. Four years later, the most popular film in the Soviet Union told the story again, with the Americans as villains.
+That morning, German soldiers on a broken bridge had waved white flags, then opened fire. So when strangers climbed onto the same bridge in the afternoon, a young Soviet lieutenant expected another trick. It was the Americans.
+
+You'll meet a signaller embarrassed by the mud on his uniform, a nurse with a bunch of lilac, a company commander who could only talk with a map, and four men who rode off in an American jeep. Four years later, the most popular film in the Soviet Union told the story again, with the Americans as villains.
 
 Chapters
 0:00 The broken bridge
@@ -40,20 +42,17 @@ George Krol, Foreign Service Journal, September 2020
 Michigan Daily, spring 1955 (the fingerprinting dispute)
 
 Pictures
-US Army photographs and maps from "The Last Offensive" and "The Supreme Command" (US Army Center of Military History)
-Harry S. Truman Library & Museum
-Maps drawn for this channel
-No Soviet photographs and no frames from the 1949 film are shown.
+Public-domain US Army photographs and maps from "The Last Offensive" and "The Supreme Command" (US Army Center of Military History), and public-domain photographs from the Harry S. Truman Library & Museum. Some maps were drawn for this channel. No Soviet photographs and no frames from the 1949 film are shown.
 
-Every quotation shown on screen is from the sources above.
+Was someone in your family at the Elbe in April 1945, on either bank? Tell us about them in the comments. We read every one.
 
-If someone in your family was at the Elbe in April 1945, on either bank, tell us about them in the comments. We read every one.
+#WW2 #History #ElbeDay
 ```
 
 ## Tags
 
 ```
-elbe day, meeting on the elbe, torgau 1945, red army, soviet soldiers, world war 2, ww2 history, eastern front, cold war, april 1945, history documentary, the other side
+elbe day, meeting on the elbe, torgau 1945, elbe day 1945, soviet and american soldiers, red army, soviet soldiers, us army ww2, world war 2, ww2 history, ww2 documentary, eastern front, end of ww2 in europe, april 1945, battle of berlin, cold war, cold war history, stalin, soviet propaganda film, history documentary, seen from the other side
 ```
 
 ## Settings on the upload page
