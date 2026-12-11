@@ -1,0 +1,197 @@
+{
+ "video": 2,
+ "title": "They Shook Hands on the Elbe. Four Years Later, Moscow Made Them Enemies.",
+ "folder": "war-channel/episodes/02-elbe",
+ "voice": "The same narrator voice as video 1 (your ElevenLabs voice), with the same settings, so the channel keeps one voice.",
+ "asks": "The two subscribe asks, at the end of section 05 and the end of section 12, are part of the script on purpose. There is no ask in the first eight minutes.",
+ "wordsNote": "These are the words an AI voice is most likely to say wrong. Russian names put the weight on the syllable in capitals; German place names are said the German way. If a word comes out wrong, type it the way the last column shows and generate that section again. The two marked as a best guess are American surnames whose family pronunciation I could not hear.",
+ "sections": [
+  [
+   "The broken bridge",
+   "On the afternoon of the twenty-fifth",
+   "Low and close, like describing a photograph. A beat after \"he survived by a miracle.\" Read \"another German trick\" plainly, not dramatically. \"He was wrong.\" stands alone. Give each person in the list a breath. The last two lines are quiet and certain."
+  ],
+  [
+   "Red and green",
+   "By the third week of April",
+   "Steady and factual: the orders and the plan. Slightly crisper for the rockets. Pause before \"These are his words\" and after the quotation. \"And away from men like him.\" is low, with a pause after it."
+  ],
+  [
+   "The wrong river",
+   "The Americans, for their part",
+   "A shade lighter, almost dry, for the Americans breaking their orders. Read the official-history line slowly, as a quotation. Drop the voice for the refugees on the far bank: plain, no drama. \"was the Red Army\" ends the section firmly."
+  ],
+  [
+   "Mud and no helmets",
+   "What happened next is usually told",
+   "Warm and human. Read Olshansky's words a little shyly, as an embarrassed young man. Smile slightly at \"We understood each other and laughed.\" Slow right down for \"For the first time our soldiers walked upright\" and leave silence after \"untroubled happiness and hope.\" The last paragraph is gentle."
+  ],
+  [
+   "Lilac",
+   "On the same stretch of river",
+   "Tender, unhurried. Read her words simply, without acting. A small lift at the pipe. Leave a real pause before \"No shooting, no wounded, no dead.\" and say it slowly. The subscribe ask at the end is friendly and one notch lighter, as if turning to the viewer, then back into the story."
+  ],
+  [
+   "Moscow, America, don't shoot",
+   "It was about four o'clock",
+   "Build a little tension as Robertson climbs onto the bridge. \"Moscow. America. Don't shoot.\" are three separate beats, not shouted. Even and fair for the two versions of the meeting. Soften for the soldiers washing in the river, and read the old soldier's tears quietly."
+  ],
+  [
+   "The jeep ride",
+   "What happened next was not in anyone's orders",
+   "Slightly quicker: a journey. Read the Germans walking west with quiet disbelief. Pause before his words about the pistols. \"And the four men in the jeep were the Red Army.\" lands with a pause. A dry touch on the court-martial. \"The world remembers Torgau...\" is two calm sentences. Light for the souvenirs."
+  ],
+  [
+   "Twenty-four salvos",
+   "On the twenty-seventh of April",
+   "Formal for the announcements. Then lower and slower from \"But for the four men\". State the counter-intelligence account flatly, and make \"so hold it lightly\" sound honest, not doubtful of everything."
+  ],
+  [
+   "The medal",
+   "There is one more story",
+   "Gentle, with a little warmth and amusement, never mocking. Read his beliefs as a list, one breath each. \"None of it was true.\" is plain. The last line, about the orphans, is quiet and kind."
+  ],
+  [
+   "The film",
+   "By July, the Americans",
+   "Measured. Read the film's plot evenly, like a summary, without sarcasm. \"It won a Stalin Prize.\" is flat. Slow down for \"Think of the men from the river\". The Mosfilm line is read as a statement of fact."
+  ],
+  [
+   "Ten years on",
+   "Stalin died in nineteen fifty-three",
+   "Calm and fair. Pause before Silvashko's words each time. \"Each side blamed the other.\" is level. \"And still we met, in Moscow.\" has a touch of pride. End softly on the glasses raised."
+  ],
+  [
+   "The other side of the river",
+   "And then the men from the river",
+   "The slowest section. Plain and gentle for the lives after. Give each image in the closing list a breath. Pause before Goloborodko's words and read them as at the end of section 04. \"from the other side of the river\" is the last line of the story: let it end, then pause. The final ask is warm and direct, like speaking to one person."
+  ]
+ ],
+ "words": [
+  [
+   "Alexander Silvashko",
+   "al-ex-AN-der sil-VASH-ko",
+   "Sil-vash-ko"
+  ],
+  [
+   "Torgau",
+   "TOR-gow (rhymes with now)",
+   "Tor-gow"
+  ],
+  [
+   "Elbe",
+   "EL-buh",
+   "El-buh"
+  ],
+  [
+   "Neisse",
+   "NICE-uh",
+   "Nice-uh"
+  ],
+  [
+   "Grigory Goloborodko",
+   "gri-GOR-ee go-lo-bo-ROD-ko",
+   "Gri-gor-ee Go-lo-bo-rod-ko"
+  ],
+  [
+   "Gleb Baklanov",
+   "GLEB bah-KLAH-nof",
+   "Gleb Bah-klah-nof"
+  ],
+  [
+   "Alexander Olshansky",
+   "al-ex-AN-der ol-SHAN-skee",
+   "Ol-shan-skee"
+  ],
+  [
+   "Goebbels",
+   "GUR-buls",
+   "Gur-buls"
+  ],
+  [
+   "Mulde",
+   "MOOL-duh",
+   "Mool-duh"
+  ],
+  [
+   "Albert Kotzebue",
+   "KOT-zuh-boo (best guess for his family's own say)",
+   "Kot-zuh-boo"
+  ],
+  [
+   "Leckwitz",
+   "LECK-vits",
+   "Leck-vits"
+  ],
+  [
+   "Strehla",
+   "SHTRAY-lah",
+   "Shtray-lah"
+  ],
+  [
+   "Kreinitz",
+   "KRY-nits",
+   "Kry-nits"
+  ],
+  [
+   "Willys",
+   "WILL-iss",
+   "Will-iss"
+  ],
+  [
+   "Lyubov Kozinchenko",
+   "lyoo-BOFF ko-zin-CHEN-ko",
+   "Lyoo-boff Ko-zin-chen-ko"
+  ],
+  [
+   "Larionov",
+   "lah-ree-OH-nof",
+   "Lah-ree-oh-nof"
+  ],
+  [
+   "Neda",
+   "NEH-dah",
+   "Neh-dah"
+  ],
+  [
+   "Andreyev",
+   "an-DRAY-ef",
+   "An-dray-ef"
+  ],
+  [
+   "Reinhardt",
+   "RINE-hart",
+   "Rine-hart"
+  ],
+  [
+   "SMERSH",
+   "SMERSH (one word, not letters)",
+   "Smersh"
+  ],
+  [
+   "Alexei Gorlinsky",
+   "al-ex-AY gor-LIN-skee",
+   "Gor-lin-skee"
+  ],
+  [
+   "Mosfilm",
+   "MOSS-film",
+   "Moss-film"
+  ],
+  [
+   "Grigori Aleksandrov",
+   "gri-GOR-ee al-ex-AHN-drof",
+   "Al-ex-ahn-drof"
+  ],
+  [
+   "Shostakovich",
+   "shos-tah-KO-vich",
+   "Shos-tah-ko-vich"
+  ],
+  [
+   "Joseph Polowsky",
+   "po-LOW-skee (best guess)",
+   "Po-low-skee"
+  ]
+ ]
+}

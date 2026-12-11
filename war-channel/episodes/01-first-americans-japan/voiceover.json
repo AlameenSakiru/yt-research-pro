@@ -1,0 +1,152 @@
+{
+ "video": 1,
+ "title": "What the Japanese Really Thought When the First Americans Landed",
+ "folder": "war-channel/episodes/01-first-americans-japan",
+ "voice": "A male narrator: the voice made from the prompt in war-channel/episodes/01-first-americans-japan/voice.md (calm, low, British, late fifties). Use exactly the same voice and settings for the whole video, and keep this voice for future videos.",
+ "asks": "The two subscribe asks, at the end of section 05 and the end of section 12, are part of the script on purpose. There is no ask in the first nine minutes.",
+ "wordsNote": "These are the words an AI voice is most likely to say wrong. Japanese names take an even weight on every syllable; the capitals only show where an English speaker should lean slightly. If a word comes out wrong, type it the way the last column shows and generate that section again. The one marked as a best guess is a surname I could not hear said aloud.",
+ "sections": [
+  [
+   "The road to Yokohama",
+   "On the thirtieth of August",
+   "Low and steady, like someone describing a photograph. Leave a full beat after \"In one of them sat General Douglas MacArthur.\" and a longer one after \"had his back turned to the Americans.\" Do not rush the list of people. \"We will come back to them\" is a quiet promise, not a shout."
+  ],
+  [
+   "The voice at noon",
+   "Her name was Yoshizawa",
+   "Gentle and close, as if reading over her shoulder. Slow down for \"in an instant the streets were dead quiet\" and leave silence after it. Read the Emperor's line plainly and a little slower than the rest. \"The war was over. They were still alive.\" is relief. The last two sentences turn cold."
+  ],
+  [
+   "What they had been told",
+   "Everyone knew what the enemy",
+   "Flat and factual at first: this is what people were taught, not what you believe. Say the Japanese phrase carefully. Pause before \"These are her words\" and again after it. Read her memory simply, in a softer voice, without acting."
+  ],
+  [
+   "Dying is cheap",
+   "And not everyone was ready",
+   "A little more tension. \"The one that had surrendered, or the one that had not.\" should hang in the air. Pause before \"Dying is cheap\" and read that passage slowly and firmly. Warm up for the garden. \"It was the first crack in the story.\" is quiet and final."
+  ],
+  [
+   "Backs to the road",
+   "She had the place right",
+   "Pick up the pace slightly for the landing. Drop back down for \"Which brings us back to that road.\" Give the two reporters' answers evenly, with no favourite. \"Protection, or respect.\" is thoughtful. The subscribe ask at the end is friendly and relaxed, one notch lighter than the rest, as if you had turned to the viewer."
+  ],
+  [
+   "The doctor in Hiroshima",
+   "By the end of that year",
+   "Sombre but not heavy. This is a tired, decent man writing at night. Lift a little for the orphans on the steps. \"He did not find a single one.\" is dry, almost wry. Leave a beat before the last line."
+  ],
+  [
+   "Two boys",
+   "That October",
+   "Start plainly with the police instructions. Warm, almost smiling, for the first boy. Slow right down for the second. No drama on the gunshot: say it as flatly as he did. Pause before each boy's own words. \"Two small boys. The same bomb.\" is four short beats."
+  ],
+  [
+   "What could not be printed",
+   "Among the adults",
+   "Serious and plain. No outrage and no softening: state it and let it stand. A clear pause after \"The fear had not been all propaganda.\" and after \"The very first day.\" Keep the last two sentences level."
+  ],
+  [
+   "Hunger",
+   "For most Japanese, though",
+   "Quiet. \"It was hunger.\" stands alone, with silence before and after. Read the figures without hurry. Tender for the wedding kimono and the two rolls of bread. Brighten slightly for the school lunches. The final sentence is said simply, with a small pause before \"at school\"."
+  ],
+  [
+   "The photograph",
+   "One more moment",
+   "Measured, like describing the picture while looking at it. Let \"the dignity was with the Emperor\" land. Say the pun lightly, then translate it plainly. The last sentence is the point of the section: slow and clear."
+  ],
+  [
+   "What is left",
+   "So what is left",
+   "Reflective. Plain for the facts about today. Slow down at \"And it is running out.\" Read the two men's ages gently."
+  ],
+  [
+   "The other side of the road",
+   "Go back, one last time",
+   "The slowest section. Return to the opening tone. Give each person in the list a breath. \"That is what it looked like from the other side.\" is the last line of the story: let it end, then pause. The final ask is warm and direct, like speaking to one person."
+  ]
+ ],
+ "words": [
+  [
+   "Yoshizawa Hisako",
+   "yo-shee-ZAH-wah hee-SAH-ko",
+   "Yo-shee-zah-wah Hee-sah-ko"
+  ],
+  [
+   "Kichiku Beiei",
+   "kee-chee-koo BAY-ay",
+   "Kee-chee-koo Bay-ay"
+  ],
+  [
+   "Saipan",
+   "sy-PAN",
+   "Sy-pan"
+  ],
+  [
+   "Kanagawa",
+   "kah-nah-GAH-wah",
+   "Kah-nah-gah-wah"
+  ],
+  [
+   "Masaka Ono",
+   "mah-SAH-kah OH-no",
+   "Mah-sah-kah Oh-no"
+  ],
+  [
+   "Atsugi",
+   "AHT-soo-ghee, with a hard g",
+   "Aht-soo-ghee"
+  ],
+  [
+   "Kanda",
+   "KAHN-dah",
+   "Kahn-dah"
+  ],
+  [
+   "Stutler",
+   "STUT-ler (best guess)",
+   "Stut-ler"
+  ],
+  [
+   "Michihiko Hachiya",
+   "mee-chee-HEE-ko hah-CHEE-yah",
+   "Mee-chee-hee-ko Hah-chee-yah"
+  ],
+  [
+   "Hirosuke Yokota",
+   "hee-ROSS-keh yo-KO-tah",
+   "Hee-ross-keh Yo-ko-tah"
+  ],
+  [
+   "Masaki Hironaka",
+   "mah-SAH-kee hee-ro-NAH-kah",
+   "Mah-sah-kee Hee-ro-nah-kah"
+  ],
+  [
+   "Nagai Kafu",
+   "nah-GUY kah-FOO",
+   "Nah-guy Kah-foo"
+  ],
+  [
+   "Ginza",
+   "GHIN-zah, with a hard g",
+   "Ghin-zah"
+  ],
+  [
+   "Yokosuka",
+   "yo-KOSS-kah",
+   "Yo-koss-kah"
+  ],
+  [
+   "Terasaki",
+   "teh-rah-SAH-kee",
+   "Teh-rah-sah-kee"
+  ],
+  [
+   "Demo-kurushi",
+   "DEH-mo koo-ROO-shee",
+   "Deh-mo koo-roo-shee"
+  ]
+ ]
+}

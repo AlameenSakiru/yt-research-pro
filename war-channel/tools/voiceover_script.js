@@ -1,24 +1,14 @@
 const fs = require('fs');
 const { Document, Packer, Paragraph, TextRun, Header, Footer, PageNumber, AlignmentType, HeadingLevel, LevelFormat,
   Table, TableRow, TableCell, WidthType, ShadingType, BorderStyle, PageBreak } = require('docx');
-const [,, src, out] = process.argv;
+const path = require('path');
+// Usage: node voiceover_script.js <episode_dir>   (reads narration.txt and voiceover.json, writes voiceover-script.docx)
+const ep = process.argv[2];
+const cfg = JSON.parse(fs.readFileSync(path.join(ep, 'voiceover.json'), 'utf8'));
+const src = path.join(ep, 'narration.txt'), out = path.join(ep, 'voiceover-script.docx');
 const WPM = 150, F = 'Arial', INK = '1F2933', GREY = '5B6675', BLUE = '1F5A7A';
 const paras = fs.readFileSync(src, 'utf8').split(/\n\s*\n/).map(p => p.trim()).filter(Boolean);
-const TITLE = 'What the Japanese Really Thought When the First Americans Landed';
-const sections = [
-  ['The road to Yokohama', 'On the thirtieth of August', 'Low and steady, like someone describing a photograph. Leave a full beat after "In one of them sat General Douglas MacArthur." and a longer one after "had his back turned to the Americans." Do not rush the list of people. "We will come back to them" is a quiet promise, not a shout.'],
-  ['The voice at noon', 'Her name was Yoshizawa', 'Gentle and close, as if reading over her shoulder. Slow down for "in an instant the streets were dead quiet" and leave silence after it. Read the Emperor\'s line plainly and a little slower than the rest. "The war was over. They were still alive." is relief. The last two sentences turn cold.'],
-  ['What they had been told', 'Everyone knew what the enemy', 'Flat and factual at first: this is what people were taught, not what you believe. Say the Japanese phrase carefully. Pause before "These are her words" and again after it. Read her memory simply, in a softer voice, without acting.'],
-  ['Dying is cheap', 'And not everyone was ready', 'A little more tension. "The one that had surrendered, or the one that had not." should hang in the air. Pause before "Dying is cheap" and read that passage slowly and firmly. Warm up for the garden. "It was the first crack in the story." is quiet and final.'],
-  ['Backs to the road', 'She had the place right', 'Pick up the pace slightly for the landing. Drop back down for "Which brings us back to that road." Give the two reporters\' answers evenly, with no favourite. "Protection, or respect." is thoughtful. The subscribe ask at the end is friendly and relaxed, one notch lighter than the rest, as if you had turned to the viewer.'],
-  ['The doctor in Hiroshima', 'By the end of that year', 'Sombre but not heavy. This is a tired, decent man writing at night. Lift a little for the orphans on the steps. "He did not find a single one." is dry, almost wry. Leave a beat before the last line.'],
-  ['Two boys', 'That October', 'Start plainly with the police instructions. Warm, almost smiling, for the first boy. Slow right down for the second. No drama on the gunshot: say it as flatly as he did. Pause before each boy\'s own words. "Two small boys. The same bomb." is four short beats.'],
-  ['What could not be printed', 'Among the adults', 'Serious and plain. No outrage and no softening: state it and let it stand. A clear pause after "The fear had not been all propaganda." and after "The very first day." Keep the last two sentences level.'],
-  ['Hunger', 'For most Japanese, though', 'Quiet. "It was hunger." stands alone, with silence before and after. Read the figures without hurry. Tender for the wedding kimono and the two rolls of bread. Brighten slightly for the school lunches. The final sentence is said simply, with a small pause before "at school".'],
-  ['The photograph', 'One more moment', 'Measured, like describing the picture while looking at it. Let "the dignity was with the Emperor" land. Say the pun lightly, then translate it plainly. The last sentence is the point of the section: slow and clear.'],
-  ['What is left', 'So what is left', 'Reflective. Plain for the facts about today. Slow down at "And it is running out." Read the two men\'s ages gently.'],
-  ['The other side of the road', 'Go back, one last time', 'The slowest section. Return to the opening tone. Give each person in the list a breath. "That is what it looked like from the other side." is the last line of the story: let it end, then pause. The final ask is warm and direct, like speaking to one person.'],
-];
+const TITLE = cfg.title, sections = cfg.sections;
 const starts = sections.map(s => { const i = paras.findIndex(p => p.startsWith(s[1])); if (i < 0) throw new Error('missing ' + s[1]); return i; });
 if (starts[0] !== 0) throw new Error('first marker');
 const words = t => t.split(/\s+/).filter(Boolean).length;
@@ -38,24 +28,7 @@ const cell = (t, w, head) => new TableCell({
   children: [new Paragraph({ spacing: { after: 0 }, children: [run(t, { size: 20, bold: !!head })] })],
 });
 const W = [2400, 4160, 2800];
-const wordsTable = [
-  ['Yoshizawa Hisako', 'yo-shee-ZAH-wah hee-SAH-ko', 'Yo-shee-zah-wah Hee-sah-ko'],
-  ['Kichiku Beiei', 'kee-chee-koo BAY-ay', 'Kee-chee-koo Bay-ay'],
-  ['Saipan', 'sy-PAN', 'Sy-pan'],
-  ['Kanagawa', 'kah-nah-GAH-wah', 'Kah-nah-gah-wah'],
-  ['Masaka Ono', 'mah-SAH-kah OH-no', 'Mah-sah-kah Oh-no'],
-  ['Atsugi', 'AHT-soo-ghee, with a hard g', 'Aht-soo-ghee'],
-  ['Kanda', 'KAHN-dah', 'Kahn-dah'],
-  ['Stutler', 'STUT-ler (best guess)', 'Stut-ler'],
-  ['Michihiko Hachiya', 'mee-chee-HEE-ko hah-CHEE-yah', 'Mee-chee-hee-ko Hah-chee-yah'],
-  ['Hirosuke Yokota', 'hee-ROSS-keh yo-KO-tah', 'Hee-ross-keh Yo-ko-tah'],
-  ['Masaki Hironaka', 'mah-SAH-kee hee-ro-NAH-kah', 'Mah-sah-kee Hee-ro-nah-kah'],
-  ['Nagai Kafu', 'nah-GUY kah-FOO', 'Nah-guy Kah-foo'],
-  ['Ginza', 'GHIN-zah, with a hard g', 'Ghin-zah'],
-  ['Yokosuka', 'yo-KOSS-kah', 'Yo-koss-kah'],
-  ['Terasaki', 'teh-rah-SAH-kee', 'Teh-rah-sah-kee'],
-  ['Demo-kurushi', 'DEH-mo koo-ROO-shee', 'Deh-mo koo-roo-shee'],
-];
+const wordsTable = cfg.words;
 const table = new Table({
   width: { size: 9360, type: WidthType.DXA }, columnWidths: W,
   rows: [new TableRow({ tableHeader: true, children: ['Word in the script', 'How it should sound', 'If the AI gets it wrong, type'].map((t, i) => cell(t, W[i], true)) }),
@@ -64,17 +37,17 @@ const table = new Table({
 
 const front = [
   new Paragraph({ heading: HeadingLevel.TITLE, children: [new TextRun({ text: 'Voiceover script', font: F })] }),
-  new Paragraph({ spacing: { after: 80, line: 276 }, children: [new TextRun({ text: 'Video 1: ', font: F, bold: true, color: BLUE, size: 26 }), new TextRun({ text: TITLE, font: F, color: BLUE, size: 26 })] }),
-  new Paragraph({ spacing: { after: 240, line: 276 }, children: [new TextRun({ text: `${N} sections · ${total.toLocaleString('en-US')} words · about ${Math.round(total / WPM * 2) / 2} minutes of voice at ${WPM} words a minute (about 18 minutes with a faster voice, 21 with a slower one)`, font: F, color: GREY, size: 22 })] }),
+  new Paragraph({ spacing: { after: 80, line: 276 }, children: [new TextRun({ text: `Video ${cfg.video}: `, font: F, bold: true, color: BLUE, size: 26 }), new TextRun({ text: TITLE, font: F, color: BLUE, size: 26 })] }),
+  new Paragraph({ spacing: { after: 240, line: 276 }, children: [new TextRun({ text: `${N} sections · ${total.toLocaleString('en-US')} words · about ${Math.round(total / WPM * 2) / 2} minutes of voice at ${WPM} words a minute (about ${Math.round(total / 165)} minutes with a faster voice, ${Math.round(total / 135)} with a slower one)`, font: F, color: GREY, size: 22 })] }),
   h2('How to use this script'),
   num(`Make one audio file per section. Each section starts on a new page and gives its file name, 01.mp3 to ${pad(N)}.mp3.`),
   num('Paste only the text inside the shaded box. Never paste the heading, the file name or the "How to read it" line: the AI will read them aloud.'),
   num('Use the "How to read it" line to set the tone. If your tool has a style or emotion setting, use it there; otherwise just pick the take that sounds closest.'),
   num(`Use the same voice and the same settings for all ${N} sections, so the video sounds like one narrator.`),
   num('Listen to every section before you upload. If one word comes out wrong, fix it with the table below and regenerate only that paragraph.'),
-  num(`Upload the ${N} files to war-channel/episodes/01-first-americans-japan/voice/ in the GitHub repository.`),
+  num(`Upload the ${N} files to ${cfg.folder}/voice/ in the GitHub repository.`),
   h2('Voice settings'),
-  bul('A male narrator: the voice made from the prompt in war-channel/episodes/01-first-americans-japan/voice.md (calm, low, British, late fifties). Use exactly the same voice and settings for the whole video, and keep this voice for future videos.'),
+  bul(cfg.voice),
   bul('Voice: a calm, low, clear documentary narrator. Serious, never excited.'),
   bul('Speed: start at the default. If it sounds rushed, slow it slightly (for example 0.95) and keep the same speed for every section.'),
   bul('Consistency: if your tool has a "stability" setting, set it fairly high so the voice does not change between sections.'),
@@ -84,10 +57,10 @@ const front = [
   bul('Every number, year and date is written out in words, so the AI reads them the way a person would.'),
   bul('There are no brackets, three dots or stage directions inside the shaded boxes; the pauses are in the directions for each section.'),
   bul('When the script uses someone\'s own words, the sentence before says so ("These are her words", "he wrote"). Leave a short pause before and after the quoted words.'),
-  bul('The two subscribe asks, at the end of section 05 and the end of section 12, are part of the script on purpose. There is no ask in the first nine minutes.'),
+  bul(cfg.asks),
   bul(`Save each section as its own file, named 01.mp3 to ${pad(N)}.mp3, in the order of this script. One long recording also works: say so and it will be cut into sections.`),
   h2('Words to listen for'),
-  new Paragraph({ spacing: { after: 160, line: 276 }, children: [new TextRun({ text: 'These are the words an AI voice is most likely to say wrong. Japanese names take an even weight on every syllable; the capitals only show where an English speaker should lean slightly. If a word comes out wrong, type it the way the last column shows and generate that section again. The one marked as a best guess is a surname I could not hear said aloud.', font: F, color: GREY, size: 22 })] }),
+  new Paragraph({ spacing: { after: 160, line: 276 }, children: [new TextRun({ text: cfg.wordsNote, font: F, color: GREY, size: 22 })] }),
   table,
 ];
 
@@ -134,7 +107,7 @@ const doc = new Document({
   ] },
   sections: [{
     properties: { page: { size: { width: 12240, height: 15840 }, margin: { top: 1440, right: 1440, bottom: 1440, left: 1440 } } },
-    headers: { default: new Header({ children: [new Paragraph({ alignment: AlignmentType.RIGHT, children: [new TextRun({ text: 'Video 1 voiceover script', font: F, color: GREY, size: 18 })] })] }) },
+    headers: { default: new Header({ children: [new Paragraph({ alignment: AlignmentType.RIGHT, children: [new TextRun({ text: `Video ${cfg.video} voiceover script`, font: F, color: GREY, size: 18 })] })] }) },
     footers: { default: new Footer({ children: [new Paragraph({ alignment: AlignmentType.CENTER, children: [
       new TextRun({ text: 'Page ', font: F, color: GREY, size: 18 }), new TextRun({ children: [PageNumber.CURRENT], font: F, color: GREY, size: 18 }),
       new TextRun({ text: ' of ', font: F, color: GREY, size: 18 }), new TextRun({ children: [PageNumber.TOTAL_PAGES], font: F, color: GREY, size: 18 })] })] }) },
