@@ -210,7 +210,8 @@ class Text:
             e = min(1.0, max(0.0, (t - self.t0 - 0.15 - i * self.step) / FADE_IN))
             if e <= 0: continue
             e = e * e * (3 - 2 * e); dy = round((1 - e) * 12)
-            a[y0:y1] = self.alpha[y0 - dy:y1 - dy] * e; rgb[y0:y1] = self.rgb[y0 - dy:y1 - dy]
+            s0 = max(0, y0 - dy); d0 = s0 + dy          # the line slides up into place; nothing above the frame's top edge
+            a[d0:y1] = self.alpha[s0:y1 - dy] * e; rgb[d0:y1] = self.rgb[s0:y1 - dy]
         return rgb, a * o
 
 # ---------------------------------------------------------------- frames
@@ -225,7 +226,7 @@ def effects():
         _fx['low'] = (np.clip(low * 1.5, 0, 1) * 0.86)[:, :, None]
         _fx['foot'] = (np.clip((y / H - 0.82) / 0.18, 0, 1) * np.clip((x / W - 0.3) / 0.4, 0, 1) * 0.6)[:, :, None]
         rng = np.random.default_rng(3)
-        _fx['grain'] = [rng.normal(0, 7.0, (H // 2, W // 2)).astype(np.float32) for _ in range(6)]
+        _fx['grain'] = [rng.normal(0, 6.0, (H // 2, W // 2)).astype(np.float32) for _ in range(6)]
         _fx['flick'] = rng.normal(0, 0.012, 100000).astype(np.float32)
     return _fx
 
@@ -261,7 +262,7 @@ def render(ep, m, sched, k, out):
     caps = {id(p): caption_layer(p.cap) for p in pics if p.cap}
     video = os.path.join(out, f'section-{k + 1:02d}.mp4')
     ff = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                           '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-g', '60', video], stdin=subprocess.PIPE)
+                           '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '8M', '-bufsize', '16M', '-pix_fmt', 'yuv420p', '-g', '60', video], stdin=subprocess.PIPE)
     seed = zlib.crc32(str(k).encode())
     for f in range(n):
         t = f / FPS
