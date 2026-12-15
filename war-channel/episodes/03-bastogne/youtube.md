@@ -50,7 +50,7 @@ Was someone in your family at Bastogne in December 1944, on either side of the l
 ## Tags
 
 ```
-battle of the bulge, bastogne, siege of bastogne, nuts reply, mcauliffe nuts, 101st airborne, ardennes offensive, ardennes 1944, december 1944, panzer lehr, german surrender demand, surrender note, luttwitz, kokott, volksgrenadier, german army, wehrmacht, world war 2, ww2, wwii, ww2 history, ww2 documentary, western front, christmas 1944, patton, 4th armored division, military history, history documentary, german perspective, seen from the other side
+battle of the bulge, bastogne, siege of bastogne, nuts reply, mcauliffe nuts, anthony mcauliffe, 101st airborne, 101st airborne bastogne, battle of the bulge german perspective, german perspective ww2, bastogne 1944, ardennes 1944, ardennes offensive, why germany lost the battle of the bulge, bastogne surrender, panzer lehr, luttwitz, kokott, christmas 1944, patton bastogne, 4th armored division, ww2, world war 2, ww2 documentary, ww2 history, military history, seen from the other side
 ```
 
 ## Settings on the upload page
