@@ -71,6 +71,10 @@ Videos 2 to 5 are chosen one at a time, each checked on YouTube first the way vi
 
 The meeting of Soviet and American soldiers on the Elbe, 25 April 1945, told from the Soviet side. Chosen 10 December 2026 (`episodes/02-elbe/research/topic-check.md`). Research brief, with every moment marked by how far it is checked: `episodes/02-elbe/research/brief.md`. Working notes beside it: `soviet-side.md`, `timeline-and-aftermath.md`, `pictures.md`. Research closed 11 December 2026 (brief marked FINAL). Script written 11 December 2026: `episodes/02-elbe/narration.txt` (3,085 words, about 20 minutes, 12 sections), sources in `sources.md`, picture plan in `visuals.md`, voiceover script for ElevenLabs in `voiceover-script.docx` (built with `node tools/voiceover_script.js episodes/02-elbe`). Voice recorded 11 December 2026 (20 min 1 s, one take) and cut into `episodes/02-elbe/voice/01.mp3` to `12.mp3`. Pictures collected 11 December 2026: 19 public-domain US government photographs and 2 period maps in `episodes/02-elbe/pictures/` (credits in `pictures/credits.md`), plus 5 maps drawn with `tools/maps_elbe.py`. Edit list: `episodes/02-elbe/edit.py` (69 cards). Video built 11 December 2026 (20 min 23 s); the file is too large for the repository and is rebuilt with `python3 tools/video/build.py episodes/02-elbe render` then `join`. Title, description and chapters: `episodes/02-elbe/youtube.md`.
 
+## Video 3
+
+The siege of Bastogne, December 1944, told from the German side: the two officers who carried the surrender note on 22 December, and the commanders behind it. Chosen 15 December 2026 after `reports/War history demand December 2026 update.md` (in the repository root). Research closed 15 December 2026: `episodes/03-bastogne/research/brief.md` (FINAL), with `german-side.md`, `timeline-and-us-side.md`, `topic-check.md`, `pictures.md` and `army-photos.json` beside it. Working title: Two German Officers Walked Into Bastogne With a Surrender Note | Battle of the Bulge. Target: publish by 20 to 21 December.
+
 Still in reserve: when Japan's sailors realised what they were up against.
 
 ## Who does what
