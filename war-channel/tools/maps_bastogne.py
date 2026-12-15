@@ -15,10 +15,16 @@ from PIL import Image, ImageDraw, ImageFont
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from maps import base, place, frame_width, FONT, INK, RED
+import maps, maps_elbe
+from maps import base, place, frame_width, FONT, RED
 from maps_elbe import rivers, label, arrow
 
-def europe(out):
+def europe(out, dark=False):
+    """dark=True draws the same map for the dark-archive look: charcoal land, near-black sea, off-white ink, a brighter red."""
+    if dark:
+        maps.PAPER, maps.SEA, maps.INK = '#2c2a27', '#14191c', '#e8e1d3'
+        maps_elbe.RIVER, maps_elbe.NOTE = '#5d7780', '#a9b4b8'
+    INK, red = maps.INK, '#d8483a' if dark else RED
     lat0, lat1 = 49.25, 51.55; w = frame_width(lat0, lat1, 5.4); lon0 = 5.35 - w / 2
     fig, ax, m = base(lon0, lon0 + w, lat0, lat1, 'h'); rivers(m, 1.2)
     place(ax, m, 4.4025, 51.2194, 'Antwerp', big=True, dx=18, dy=8)
@@ -28,13 +34,13 @@ def europe(out):
     place(ax, m, 4.9167, 50.2667, 'Dinant', dx=-16, dy=-30, ha='right')
     place(ax, m, 6.0836, 50.7756, 'Aachen', dx=16, dy=6)
     place(ax, m, 6.13, 49.6114, 'Luxembourg', dx=16, dy=-14)
-    label(ax, m, 4.62, 49.95, 'Meuse', size=28, rot=70)
+    label(ax, m, 4.62, 49.95, 'Meuse', size=28, rot=70, color=maps_elbe.NOTE)
     label(ax, m, 5.75, 50.42, 'ARDENNES', size=34, color=INK, style='normal', weight='bold')
-    arrow(ax, m, [(6.75, 50.15), (6.1, 50.12), (5.45, 50.2), (4.98, 50.32)], RED, width=10)
-    arrow(ax, m, [(4.92, 50.42), (4.7, 50.8), (4.47, 51.12)], RED, width=7, dashed=True)
-    label(ax, m, 5.55, 51.0, 'The goal:\nAntwerp', size=30, color=RED, style='normal', weight='bold')
-    label(ax, m, 7.2, 49.4, '16 December 1944', size=34, color=INK, style='normal')
-    fig.savefig(os.path.join(out, 'map-europe-dec-1944.png')); plt.close(fig)
+    arrow(ax, m, [(6.75, 50.15), (6.1, 50.12), (5.45, 50.2), (4.98, 50.32)], red, width=10)
+    arrow(ax, m, [(4.92, 50.42), (4.7, 50.8), (4.47, 51.12)], red, width=7, dashed=True)
+    label(ax, m, 5.55, 51.0, 'The goal:\nAntwerp', size=30, color=red, style='normal', weight='bold')
+    if not dark: label(ax, m, 7.2, 49.4, '16 December 1944', size=34, color=INK, style='normal')   # the dark video lays its own date over it
+    fig.savefig(os.path.join(out, 'map-europe-dec-1944-dark.png' if dark else 'map-europe-dec-1944.png')); plt.close(fig)
 
 def frame(src, box, dst):
     """Cut a 16:9 box out of a scanned map; the builder scales it to 1920x1080."""
@@ -63,7 +69,7 @@ def walk(src, dst):
 def main():
     src, out = sys.argv[1], sys.argv[2]; os.makedirs(out, exist_ok=True)
     S = lambda n: os.path.join(src, f'cole-map-{n}.jpg'); O = lambda n: os.path.join(out, n)
-    europe(out)
+    europe(out); europe(out, dark=True)
     frame(S('I'), (300, 800, 1700, 1587), O('cole-map-i-ardennes.jpg'))           # the German plan: Meuse, Marche, Bastogne, Libramont
     frame(S('IV'), (0, 40, 2000, 1165), O('cole-map-iv.jpg'))                       # 16-19 Dec: the road to Bastogne
     frame(S('VI'), (0, 20, 2000, 1145), O('cole-map-vi.jpg'))                       # the perimeter, 19-23 Dec

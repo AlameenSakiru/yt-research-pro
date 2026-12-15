@@ -4,6 +4,7 @@ Usage: python3 build.py episode_dir cards            draw every text card into e
        python3 build.py episode_dir plan             print the shot schedule (start time and length of every shot)
        python3 build.py episode_dir render [1 2 ...] render the named sections (all if none named) into out_dir
        python3 build.py episode_dir join             join the rendered sections into one video
+       python3 build.py episode_dir still k t        (dark style) save one finished frame of section k at t seconds
 out_dir is the VIDEO_OUT environment variable, or episode_dir/video.
 
 The episode folder holds edit.py (CARDS, CAPTIONS and SHOTS), narration.txt, voice/01.mp3.. and voice/align.json
@@ -206,8 +207,9 @@ def schedule(ep, m):
             anchor, kind, ref = s[0], s[1], s[2]; opts = s[3] if len(s) > 3 else {}
             t = 0.0 if i == 0 else max(0.0, at(anchor) - offset + LEAD - 0.25 + opts.get('shift', 0))
             rows.append([t, kind, ref, opts, anchor])
-        for i in range(len(rows) - 1):
-            if rows[i + 1][0] - rows[i][0] < 1.2: print(f'  WARNING section {k + 1}: shot at {rows[i][4]} lasts {rows[i + 1][0] - rows[i][0]:.1f}s')
+        for same in ([r for r in rows if r[1] == 'card'], [r for r in rows if r[1] != 'card']):
+            for i in range(len(same) - 1):
+                if same[i + 1][0] - same[i][0] < 1.2: print(f'  WARNING section {k + 1}: shot at {same[i][4]} lasts {same[i + 1][0] - same[i][0]:.1f}s')
         out.append((total, rows)); offset += dur[k]
     return out
 
@@ -320,11 +322,21 @@ def join(ep, m, out):
 def main():
     ep, what = os.path.abspath(sys.argv[1]), sys.argv[2]; m = load(ep)
     out = os.environ.get('VIDEO_OUT', os.path.join(ep, 'video')); os.makedirs(out, exist_ok=True)
+    dark = getattr(m, 'STYLE', 'paper') == 'dark'    # video 3 on: full-screen pictures with text over them (tools/video/dark.py)
+    if dark: import dark as D
     if what == 'cards':
         os.makedirs(os.path.join(ep, 'cards'), exist_ok=True)
-        for name, spec in m.CARDS.items(): card(spec, ep).save(os.path.join(ep, 'cards', name + '.png'))
+        for name, spec in m.CARDS.items():
+            if dark:
+                im = Image.new('RGBA', (W, H), (70, 66, 60, 255)); im.alpha_composite(D.overlay(spec, ep)); im.convert('RGB').save(os.path.join(ep, 'cards', name + '.png'))
+            else: card(spec, ep).save(os.path.join(ep, 'cards', name + '.png'))
         print(len(m.CARDS), 'cards'); return
     sched = schedule(ep, m)
+    if dark and what == 'plan': D.plan(sched); return
+    if dark and what == 'still': print(D.frame_at(ep, m, sched, int(sys.argv[3]) - 1, float(sys.argv[4]))); return
+    if dark and what == 'render':
+        for k in ([int(x) - 1 for x in sys.argv[3:]] or range(len(sched))): D.render(ep, m, sched, k, out)
+        return
     if what == 'plan':
         for k, (total, rows) in enumerate(sched):
             print(f'--- section {k + 1:02d}  {total:.1f}s')
