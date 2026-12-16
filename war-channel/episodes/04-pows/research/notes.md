@@ -47,7 +47,7 @@ loc.gov answered 503 for photo and newspaper searches today; retry later, slowly
 4. Arrival and the Pullman train; the size of the country.
 5. The camps: about 700 of them, Camp Hearne; the same rations as US soldiers; leftovers burned.
 6. Work: farms and orchards, 80 cents a day (Gräwe), the labour shortage.
-7. The hard core: Nazi enforcers inside the camps (to research: the killings at Hearne and Papago Park, and the Fort Leavenworth hangings of 1945).
+7. The hard core: Hugo Krauss beaten to death at Hearne, 17 Dec 1943 (Meisel confessed; seven convicted). Werner Drechsler hanged at Papago Park, 12 Mar 1944; seven sailors hanged at Fort Leavenworth, 25 Aug 1945 (Wikipedia, citing Whittingham 1997).
 8. Camp universities and *Der Ruf*: Hallstein; Richter and Andersch.
 9. May 1945: the camp films; rations cut.
 10. "Going home": 1946, many handed to Britain and France for up to three more years.

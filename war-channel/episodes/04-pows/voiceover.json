@@ -1,0 +1,180 @@
+{
+ "video": 4,
+ "title": "A German POW Was Held in Colorado. In 1980, He Led the UN General Assembly",
+ "folder": "war-channel/episodes/04-pows",
+ "voice": "The same narrator voice as videos 1, 2 and 3 (your ElevenLabs voice), with the same settings, so the channel keeps one voice.",
+ "asks": "The two subscribe asks, at the end of section 05 and the end of section 12, are part of the script on purpose. There is no ask in the first six minutes.",
+ "wordsNote": "These are the words an AI voice is most likely to say wrong. German names are said the German way; American place names the American way. If a word comes out wrong, type it the way the last column shows and generate that section again.",
+ "sections": [
+  [
+   "The president of the assembly",
+   "In September nineteen eighty"
+  ],
+  [
+   "Tunisia",
+   "It begins in the spring"
+  ],
+  [
+   "The empty ships",
+   "What do you do with a quarter"
+  ],
+  [
+   "The view from the train",
+   "The ships came in to New York"
+  ],
+  [
+   "The Fritz Ritz",
+   "The trains ran to camps"
+  ],
+  [
+   "Eighty cents a day",
+   "But the prisoners were not only there"
+  ],
+  [
+   "The night courts",
+   "But that was not the whole story."
+  ],
+  [
+   "The camp university",
+   "Most prisoners kept their heads down"
+  ],
+  [
+   "The films",
+   "Then came the spring of nineteen forty-five."
+  ],
+  [
+   "The long way home",
+   "The war was over. Most of the prisoners"
+  ],
+  [
+   "Five thousand",
+   "When they finally did get home"
+  ],
+  [
+   "Seen from the other side",
+   "The historian Arnold Krammer"
+  ]
+ ],
+ "words": [
+  [
+   "Rüdiger von Wechmar",
+   "RUE-dig-er fon VEKH-mar",
+   "Roo-dig-er fon Vekh-mar"
+  ],
+  [
+   "Heino Erichsen",
+   "HY-no AIR-ikh-sen",
+   "Hy-no Air-ikh-sen"
+  ],
+  [
+   "Günter Gräwe",
+   "GUEN-ter GRAY-veh",
+   "Gun-ter Gray-veh"
+  ],
+  [
+   "Hans-Jürgen von Arnim",
+   "HAHNS YUER-gen fon AR-nim",
+   "Hahns Yur-gen fon Ar-nim"
+  ],
+  [
+   "Erwin Rommel",
+   "AIR-veen ROM-mel",
+   "Air-veen Rom-mel"
+  ],
+  [
+   "Afrika Korps",
+   "AF-ri-ka KOR (the ps is silent)",
+   "Afrika Kor"
+  ],
+  [
+   "Napola",
+   "na-PO-la",
+   "Na-po-la"
+  ],
+  [
+   "Hugo Krauss",
+   "HOO-go KROWS (rhymes with house)",
+   "Hoo-go Krows"
+  ],
+  [
+   "Günther Meisel",
+   "GUEN-ter MY-zel",
+   "Gun-ter My-zel"
+  ],
+  [
+   "Werner Drechsler",
+   "VAIR-ner DREKS-ler",
+   "Vair-ner Dreks-ler"
+  ],
+  [
+   "Walter Hallstein",
+   "VAL-ter HAHL-shtine",
+   "Val-ter Hahl-shtine"
+  ],
+  [
+   "Alfred Andersch",
+   "AHL-fret AHN-dersh",
+   "Ahl-fret Ahn-dersh"
+  ],
+  [
+   "Hans Werner Richter",
+   "HAHNS VAIR-ner RIKH-ter",
+   "Hahns Vair-ner Rikh-ter"
+  ],
+  [
+   "Der Ruf",
+   "dair ROOF",
+   "Dair Roof"
+  ],
+  [
+   "Heinrich Böll",
+   "HINE-rikh BERL",
+   "Hine-rikh Berl"
+  ],
+  [
+   "Günter Grass",
+   "GUEN-ter GRAHS",
+   "Gun-ter Grahs"
+  ],
+  [
+   "Funke",
+   "FOONG-keh",
+   "Foong-keh"
+  ],
+  [
+   "Hearne (Texas)",
+   "HURN",
+   "Hurn"
+  ],
+  [
+   "Papago Park",
+   "PAH-pa-go",
+   "Pah-pa-go Park"
+  ],
+  [
+   "Algona (Iowa)",
+   "al-GO-na",
+   "Al-go-na"
+  ],
+  [
+   "Ruston",
+   "RUSS-ton",
+   "Russ-ton"
+  ],
+  [
+   "Alva",
+   "AL-va",
+   "Al-va"
+  ],
+  [
+   "Fort Leavenworth",
+   "LEV-en-worth",
+   "Lev-en-worth"
+  ],
+  [
+   "Arnold Krammer",
+   "KRAM-er",
+   "Kram-er"
+  ]
+ ]
+}
