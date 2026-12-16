@@ -1,0 +1,33 @@
+# Video 4: German POWs in America. Research notes (16 Dec 2026)
+
+## Verified (with where)
+
+- **Numbers.** 371,683 German POWs at the peak, May 1945 (Encyclopedia.com, matching the Wikipedia monthly table). About 425,000 Axis POWs in all, in about 700 camps, 46 of 48 states. The UK asked the US to take 175,000 prisoners.
+  Source for checking: Lewis & Mewha, *History of Prisoner of War Utilization by the US Army 1776-1945* (DA Pam 20-213, 1955), public domain, on HathiTrust.
+- **Crossing and arrival.** They came on Liberty ships that would otherwise have sailed home empty, up to 30,000 a month, landing at New York or Virginia. The meals aboard were the first surprise.
+  Then they rode in Pullman cars to the camps. The comfort, the size of the country and its "undamaged prosperity" amazed them (Wikipedia, citing Lewis H. Carlson, *We Were Each Other's Prisoners*, 1997, pp. 32, 70: an oral history of German and American POWs).
+- **Food.** They ate the same rations as US soldiers (Geneva Convention), with special meals at Thanksgiving and Christmas. At first they burned leftovers, fearing their rations would be cut (Wikipedia).
+- **May 1945.** Rations were cut and canteen food sales stopped, after civilian complaints and the camp discoveries. Before going home, prisoners had to watch films of the concentration camps.
+- **Going "home".** Most worked in the US until 1946. Then many were handed over to France and Britain, for up to three more years of labour.
+- **Afterwards.** About 5,000 emigrated to the US (Wikipedia citing Krammer and Carlson p. 248; Salem Press gives the same estimate).
+  Krammer: "I've yet to meet a German prisoner who doesn't tell me that it was the time of their lives."
+- **Named men** (enough to carry the story):
+  - Walter Hallstein: captured at Cherbourg on 26 June 1944, held at Camp Como, Mississippi, where he ran a "camp university" teaching law. Later the first President of the European Commission.
+  - Rüdiger von Wechmar: joined at 17, two years in the Afrika Korps, captured by the Americans, studied journalism as a POW in the US. Later West German ambassador to the UN; I believe also President of the UN General Assembly (1980), which is not yet checked.
+  - Hans Werner Richter and Alfred Andersch: POWs, Andersch at Camp Ruston, Louisiana. They edited *Der Ruf*, the POW paper started in 1945 at Fort Kearney, Rhode Island. Richter conceived Gruppe 47, the writers' group of Böll and Grass, as a prisoner.
+  - Günter Gräwe (army.mil, 2017): 18 in August 1944, wounded and captured in Normandy, crossed on the Queen Mary, then by train to Camp Lewis, Washington. His quotes: "All we cared about was the food." and "My stay here was the best (treatment) I've had."
+  - Funke, POW chaplain at Camp Algona, Iowa: "Nobody could become bored." He also said 80 fellow prisoners had become "convinced democrats".
+
+## Not yet verified: do not script yet
+
+- That prisoners believed the Luftwaffe had bombed New York. The 1944 Iowa newspaper item ("German prisoners think New York is bombed every day", Sgt. Don Frein) is on iowaheritage.org, which this session cannot reach. A forum quote of a POW book says prisoners thought trains were routed around "bombed out" cities. The newspaper item is about prisoners met in Europe.
+- Wechmar's camp and the UN General Assembly year: de.wikipedia.org is not reachable; English Wikipedia rate-limited us.
+
+## Hosts that would help (not allowed now)
+
+babel.hathitrust.org (Lewis & Mewha, public domain), www.iowaheritage.org (the 1944 item), historynet.com, de.wikipedia.org.
+loc.gov answered 503 for photo and newspaper searches today; retry later, slowly.
+
+## Pictures
+
+To find: US Army Signal Corps / OWI photographs of German POWs in US camps (LOC, National Archives, army.mil). Public domain.
