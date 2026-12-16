@@ -548,3 +548,10 @@ SHOTS = [
         ('217', 'photo', FOG, dict(out=True)),
     ],
 ]
+
+# Shorts cut from the finished video (tools/video/shorts.py): name, first anchor, last paragraph, two hook lines.
+SHORTS = [
+    ('nuts', '107', '115', 'The Germans demanded surrender.', 'This was the reply.'),
+    ('this-is-war', '121', '133', 'What the German officer', 'said when he heard "Nuts"'),
+    ('the-bluff', '143', '151', 'The guns in the surrender note', 'were not there.'),
+]
