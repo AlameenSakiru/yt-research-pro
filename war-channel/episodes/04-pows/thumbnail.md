@@ -35,3 +35,9 @@ Be honest with it: the men in front are probably Italian (Tunisia held both), so
 - No UN emblem or logo.
 - No faces made or changed by AI, and no AI "Wechmar": no free photograph of him is used.
 - No arrows other than the single "→", no emojis, no "SHOCKING".
+
+## Second thumbnail (18 Dec, after a 1.9% click-through rate in the first 3 hours)
+
+- Background: `thumbnail-background-close.jpg`, a tighter crop of the same Tunis photo, so the two smiling men's faces are large enough to read on a phone.
+- Text across the top, over a dark band: **PRISONER → UN PRESIDENT** ("UN PRESIDENT" in red), small "1943" and "1980" above each part.
+- Put it in YouTube Studio's "Test & compare" against the current thumbnail rather than swapping it outright.
