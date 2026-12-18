@@ -50,8 +50,10 @@ Did your town have a POW camp, or did someone in your family work beside German 
 
 ## Tags
 
+Checked 18 Dec against current YouTube search results. 470 of the 500 characters YouTube allows.
+
 ```
-german pow in america, german prisoners of war in america, german pow camps in america, pow camps in america, ww2 pow camps, german pows in the united states, camp hearne, fritz ritz, afrika korps prisoners, afrika korps, tunisia 1943, rudiger von wechmar, rüdiger von wechmar, un general assembly 1980, walter hallstein, hans werner richter, der ruf, werner drechsler, fort leavenworth executions, camp alva, german pow texas, german pow colorado, liberty ships, german soldiers stayed in america, ww2 german perspective, german perspective ww2, ww2, world war 2, ww2 documentary, ww2 history, military history, seen from the other side
+german pow, german pows in america, german prisoners of war in america, german pow camps in america, pow camps in america, ww2 pow camps, nazi prisoners of war in america, german pows shocked by america, camp hearne, camp alva, german pow texas, german pow colorado, afrika korps prisoners, fritz ritz, rudiger von wechmar, un general assembly 1980, german pows stayed in america, ww2 documentary, ww2 history, world war 2, seen from the other side
 ```
 
 ## Settings on the upload page
