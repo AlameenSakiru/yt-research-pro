@@ -1,6 +1,6 @@
 # Video 5 sources (script of 19 Dec 2026)
 
-Every fact in narration.txt comes from one of these. Claims marked unverified in research/notes.md are left out: losing tennis matches on purpose, phone-book searches, the "Ten Most Wanted" list, and whether the marriage ended.
+Every fact in narration.txt comes from one of these. Claims marked unverified in research/notes.md are left out: losing tennis matches on purpose, keeping his photo out of newspapers, phone-book searches, the "Ten Most Wanted" list, the exact year of the confession, and whether the marriage ended.
 
 - **Gärtner's life**: Wikipedia, "Georg Gaertner". It covers:
   - birth, parents and siblings;
@@ -35,3 +35,14 @@ Every fact in narration.txt comes from one of these. Claims marked unverified in
 - **Transfer of POWs to Britain and France, and the Krammer quote ("the time of their lives")**: video 4 sources (episodes/04-pows/sources.md).
 - **The 2009 photograph caption** ("Dennis Whiles at the age of 88, Independence Day 2009"): Wikipedia infobox.
 - **Social Security cards issued on a simple application before the 1970s**: SSA history. Proof of identity for new numbers came in from 1972. The script says "for decades" and does not give a date.
+
+## Added in the revision of 19 Dec
+
+- **His own words at the 1985 surrender** ("so frightened and confused by my unwillingness to discuss my past that she threatened to leave"; "Her bags were packed and a taxi was waiting"): NYT service report reprinted in the Detroit Free Press, Sep 1985, and UPI, 11 Sep 1985, as given in search results.
+  - The confession year differs between sources (1982 in one retelling, 1984 on Wikipedia), so the script says "in the early nineteen-eighties".
+- **"Wife of 21 years"** (married 1964): same NYT report.
+- **The call to Krammer from a telephone booth, one night**: Detroit Free Press, Sep 1985. A secondary source gives November 1983; the script gives no date.
+- **FBI fugitive warrant cancelled in 1976**: Detroit Free Press (NYT service), Sep 1985. The Army's search ended in 1963 (Wikipedia).
+- **Pro-celebrity charity tournaments**: UPI, 11 Sep 1985. Names of stars (secondary source only) are not used.
+- **Jean's words**: "I would not have urged him to do this if I did not believe in the system." UPI, 11 Sep 1985, "German POW surrenders after 40 years as a fugitive".
+- **Formal and symbolic surrender**: INS at San Pedro (formal); the Today show with Bryant Gumbel (symbolic).

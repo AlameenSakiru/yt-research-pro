@@ -3,55 +3,55 @@
  "title": "She Had No Idea Her Husband Was an Escaped German POW",
  "folder": "war-channel/episodes/05-escaped",
  "voice": "The same narrator voice as videos 1 to 4 (your ElevenLabs voice), with the same settings, so the channel keeps one voice.",
- "asks": "The two subscribe asks, at the end of section 05 and the end of section 12, are part of the script on purpose. There is no ask in the first six minutes.",
+ "asks": "There is one spoken subscribe ask, at the very end of section 12, after a short pause. The video shows a small on-screen subscribe reminder around section 05 instead of a spoken one.",
  "wordsNote": "These are the words an AI voice is most likely to say wrong. German names are said the German way; American place names the American way. If a word comes out wrong, type it the way the last column shows and generate that section again.",
  "sections": [
   [
    "The confession",
-   "In nineteen eighty-four, in Hawaii"
+   "Her bags were packed."
   ],
   [
-   "Silesia to Tunisia",
+   "The German soldier",
    "Georg Gärtner was born"
   ],
   [
-   "Deming, 1945",
-   "Georg Gärtner's camp, by the end"
+   "Why he feared going home",
+   "In May nineteen forty-five, Germany surrendered."
   ],
   [
-   "Under the gates",
+   "The escape",
    "One night in late September"
   ],
   [
-   "Dennis Whiles",
+   "A new identity",
    "He came down at San Pedro"
   ],
   [
-   "The skier and the train",
+   "The train rescue",
    "In northern California, Dennis Whiles built"
   ],
   [
-   "The hunt",
-   "How could nobody notice?"
+   "Meeting Jean",
+   "Twelve years later, he met the woman"
   ],
   [
-   "Jean",
-   "The next year, nineteen sixty-four"
+   "A marriage built on a secret",
+   "His work in construction opened a door"
   ],
   [
-   "Hawaii",
-   "In Hawaii, Jean found work"
+   "The questions",
+   "But Georg Gärtner believed they were still looking."
   ],
   [
-   "Nineteen eighty-four",
-   "By nineteen eighty-four, Jean had had enough."
+   "The taxi",
+   "Years later, he described what his silence"
   ],
   [
-   "The last prisoner",
-   "So he did what she asked."
+   "The surrender",
+   "One night, from a telephone booth"
   ],
   [
-   "The kitchen table",
+   "The family he left behind",
    "There is one more part of this story"
   ]
  ],
@@ -85,16 +85,6 @@
    "Rommel",
    "ROM-mel",
    "Rom-mel"
-  ],
-  [
-   "Lotte",
-   "LOT-teh",
-   "Lot-teh"
-  ],
-  [
-   "Emma",
-   "EM-ma",
-   "Em-ma"
   ],
   [
    "Potsdam",
@@ -137,11 +127,6 @@
    "See-air-a Ne-vad-a"
   ],
   [
-   "Donner Summit",
-   "DON-er",
-   "Donner Summit"
-  ],
-  [
    "Aptos",
    "AP-tos",
    "Ap-tos"
@@ -165,6 +150,16 @@
    "YMCA",
    "Y-M-C-A, letter by letter",
    "Y M C A"
+  ],
+  [
+   "Jean",
+   "JEEN",
+   "Jeen"
+  ],
+  [
+   "Hitler",
+   "HIT-ler",
+   "Hit-ler"
   ]
  ]
 }
