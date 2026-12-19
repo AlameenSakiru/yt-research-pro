@@ -1,0 +1,170 @@
+{
+ "video": 5,
+ "title": "She Had No Idea Her Husband Was an Escaped German POW",
+ "folder": "war-channel/episodes/05-escaped",
+ "voice": "The same narrator voice as videos 1 to 4 (your ElevenLabs voice), with the same settings, so the channel keeps one voice.",
+ "asks": "The two subscribe asks, at the end of section 05 and the end of section 12, are part of the script on purpose. There is no ask in the first six minutes.",
+ "wordsNote": "These are the words an AI voice is most likely to say wrong. German names are said the German way; American place names the American way. If a word comes out wrong, type it the way the last column shows and generate that section again.",
+ "sections": [
+  [
+   "The confession",
+   "In nineteen eighty-four, in Hawaii"
+  ],
+  [
+   "Silesia to Tunisia",
+   "Georg Gärtner was born"
+  ],
+  [
+   "Deming, 1945",
+   "Georg Gärtner's camp, by the end"
+  ],
+  [
+   "Under the gates",
+   "One night in late September"
+  ],
+  [
+   "Dennis Whiles",
+   "He came down at San Pedro"
+  ],
+  [
+   "The skier and the train",
+   "In northern California, Dennis Whiles built"
+  ],
+  [
+   "The hunt",
+   "How could nobody notice?"
+  ],
+  [
+   "Jean",
+   "The next year, nineteen sixty-four"
+  ],
+  [
+   "Hawaii",
+   "In Hawaii, Jean found work"
+  ],
+  [
+   "Nineteen eighty-four",
+   "By nineteen eighty-four, Jean had had enough."
+  ],
+  [
+   "The last prisoner",
+   "So he did what she asked."
+  ],
+  [
+   "The kitchen table",
+   "There is one more part of this story"
+  ]
+ ],
+ "words": [
+  [
+   "Georg Gärtner",
+   "GAY-ork GAIRT-ner",
+   "Gay-ork Gairt-ner"
+  ],
+  [
+   "Schweidnitz",
+   "SHVIDE-nits",
+   "Shvide-nits"
+  ],
+  [
+   "Świdnica",
+   "shfeed-NEET-sa",
+   "Shfeed-neet-sa"
+  ],
+  [
+   "Silesia",
+   "sigh-LEE-zha",
+   "Sigh-lee-zha"
+  ],
+  [
+   "Afrika Korps",
+   "AF-ri-ka KOR (the ps is silent)",
+   "Afrika Kor"
+  ],
+  [
+   "Rommel",
+   "ROM-mel",
+   "Rom-mel"
+  ],
+  [
+   "Lotte",
+   "LOT-teh",
+   "Lot-teh"
+  ],
+  [
+   "Emma",
+   "EM-ma",
+   "Em-ma"
+  ],
+  [
+   "Potsdam",
+   "POTS-dam",
+   "Pots-dam"
+  ],
+  [
+   "Oder and Neisse",
+   "OH-der and NYE-seh",
+   "Oh-der and Nye-seh"
+  ],
+  [
+   "Deming (New Mexico)",
+   "DEM-ing",
+   "Dem-ing"
+  ],
+  [
+   "Papago Park",
+   "PAH-pa-go",
+   "Pah-pa-go Park"
+  ],
+  [
+   "Gila River",
+   "HEE-la",
+   "Hee-la River"
+  ],
+  [
+   "San Pedro",
+   "san PEE-dro (the Los Angeles way)",
+   "San Pee-dro"
+  ],
+  [
+   "Fresno",
+   "FREZ-no",
+   "Frez-no"
+  ],
+  [
+   "Sierra Nevada",
+   "see-AIR-a ne-VAD-a",
+   "See-air-a Ne-vad-a"
+  ],
+  [
+   "Donner Summit",
+   "DON-er",
+   "Donner Summit"
+  ],
+  [
+   "Aptos",
+   "AP-tos",
+   "Ap-tos"
+  ],
+  [
+   "Kurt Rossmeisl",
+   "KOORT ROSS-my-zel",
+   "Koort Ross-my-zel"
+  ],
+  [
+   "Arnold Krammer",
+   "KRAM-er",
+   "Kram-er"
+  ],
+  [
+   "Bryant Gumbel",
+   "BRY-ant GUM-bel",
+   "Bry-ant Gum-bel"
+  ],
+  [
+   "YMCA",
+   "Y-M-C-A, letter by letter",
+   "Y M C A"
+  ]
+ ]
+}
